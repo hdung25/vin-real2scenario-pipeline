@@ -1,0 +1,1673 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSCENARIO xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="OpenScenario.xsd">
+    <FileHeader description="synthetic_crossing_v018" author="real2sim" revMajor="1" revMinor="3" date="2026-11-26T12:48:39.708551"/>
+    <CatalogLocations/>
+    <RoadNetwork>
+        <LogicFile filepath="../road.xodr"/>
+    </RoadNetwork>
+    <Entities>
+        <ScenarioObject name="ego">
+            <Vehicle name="ego" vehicleCategory="car">
+                <BoundingBox>
+                    <Center x="0.0" y="0.0" z="0.78"/>
+                    <Dimensions width="1.73" length="4.08" height="1.56"/>
+                </BoundingBox>
+                <Performance maxSpeed="69.0" maxDeceleration="10.0" maxAcceleration="10.0"/>
+                <Axles>
+                    <FrontAxle maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.53" positionX="1.224" positionZ="0.3"/>
+                    <RearAxle maxSteering="0.0" wheelDiameter="0.6" trackWidth="1.53" positionX="-1.224" positionZ="0.3"/>
+                </Axles>
+            </Vehicle>
+        </ScenarioObject>
+        <ScenarioObject name="ped03">
+            <Pedestrian name="ped03" pedestrianCategory="pedestrian" mass="80.0">
+                <BoundingBox>
+                    <Center x="0.0" y="0.0" z="0.85"/>
+                    <Dimensions width="0.6" length="0.6" height="1.7"/>
+                </BoundingBox>
+            </Pedestrian>
+        </ScenarioObject>
+        <ScenarioObject name="parked03">
+            <Vehicle name="parked03" vehicleCategory="car">
+                <BoundingBox>
+                    <Center x="0.0" y="0.0" z="0.75"/>
+                    <Dimensions width="1.8" length="4.5" height="1.5"/>
+                </BoundingBox>
+                <Performance maxSpeed="69.0" maxDeceleration="10.0" maxAcceleration="10.0"/>
+                <Axles>
+                    <FrontAxle maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" positionX="1.3499999999999999" positionZ="0.3"/>
+                    <RearAxle maxSteering="0.0" wheelDiameter="0.6" trackWidth="1.6" positionX="-1.3499999999999999" positionZ="0.3"/>
+                </Axles>
+            </Vehicle>
+        </ScenarioObject>
+    </Entities>
+    <Storyboard>
+        <Init>
+            <Actions>
+                <Private entityRef="ego">
+                    <PrivateAction>
+                        <TeleportAction>
+                            <Position>
+                                <WorldPosition x="30.0" y="-1.75" z="0.0" h="0.0"/>
+                            </Position>
+                        </TeleportAction>
+                    </PrivateAction>
+                </Private>
+                <Private entityRef="ped03">
+                    <PrivateAction>
+                        <TeleportAction>
+                            <Position>
+                                <WorldPosition x="-1020.0" y="-1000.0" z="0.0" h="0.0"/>
+                            </Position>
+                        </TeleportAction>
+                    </PrivateAction>
+                </Private>
+                <Private entityRef="parked03">
+                    <PrivateAction>
+                        <TeleportAction>
+                            <Position>
+                                <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                            </Position>
+                        </TeleportAction>
+                    </PrivateAction>
+                </Private>
+            </Actions>
+        </Init>
+        <Story name="replay">
+            <Act name="replay_act">
+                <ManeuverGroup name="mg_ego" maximumExecutionCount="1">
+                    <Actors selectTriggeringEntities="false">
+                        <EntityRef entityRef="ego"/>
+                    </Actors>
+                    <Maneuver name="man_ego">
+                        <Event name="follow_ego" priority="override" maximumExecutionCount="1">
+                            <Action name="act_follow_ego">
+                                <PrivateAction>
+                                    <RoutingAction>
+                                        <FollowTrajectoryAction>
+                                            <TrajectoryRef>
+                                                <Trajectory name="traj_ego" closed="false">
+                                                    <Shape>
+                                                        <Polyline>
+                                                            <Vertex time="0.0">
+                                                                <Position>
+                                                                    <WorldPosition x="30.0" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.1">
+                                                                <Position>
+                                                                    <WorldPosition x="31.1" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.2">
+                                                                <Position>
+                                                                    <WorldPosition x="32.2" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.3">
+                                                                <Position>
+                                                                    <WorldPosition x="33.3" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.4">
+                                                                <Position>
+                                                                    <WorldPosition x="34.4" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.5">
+                                                                <Position>
+                                                                    <WorldPosition x="35.5" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.6">
+                                                                <Position>
+                                                                    <WorldPosition x="36.6" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.7">
+                                                                <Position>
+                                                                    <WorldPosition x="37.7" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.8">
+                                                                <Position>
+                                                                    <WorldPosition x="38.8" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.9">
+                                                                <Position>
+                                                                    <WorldPosition x="39.9" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.0">
+                                                                <Position>
+                                                                    <WorldPosition x="41.0" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.1">
+                                                                <Position>
+                                                                    <WorldPosition x="42.1" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.2">
+                                                                <Position>
+                                                                    <WorldPosition x="43.2" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.3">
+                                                                <Position>
+                                                                    <WorldPosition x="44.3" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.4">
+                                                                <Position>
+                                                                    <WorldPosition x="45.4" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.5">
+                                                                <Position>
+                                                                    <WorldPosition x="46.5" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.6">
+                                                                <Position>
+                                                                    <WorldPosition x="47.6" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.7">
+                                                                <Position>
+                                                                    <WorldPosition x="48.6999" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.8">
+                                                                <Position>
+                                                                    <WorldPosition x="49.7998" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.9">
+                                                                <Position>
+                                                                    <WorldPosition x="50.8998" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.0">
+                                                                <Position>
+                                                                    <WorldPosition x="51.9998" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.1">
+                                                                <Position>
+                                                                    <WorldPosition x="53.0999" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.2">
+                                                                <Position>
+                                                                    <WorldPosition x="54.2001" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.3">
+                                                                <Position>
+                                                                    <WorldPosition x="55.3004" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.4">
+                                                                <Position>
+                                                                    <WorldPosition x="56.4007" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.5">
+                                                                <Position>
+                                                                    <WorldPosition x="57.5008" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.6">
+                                                                <Position>
+                                                                    <WorldPosition x="58.6004" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.7">
+                                                                <Position>
+                                                                    <WorldPosition x="59.6992" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.8">
+                                                                <Position>
+                                                                    <WorldPosition x="60.7966" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.9">
+                                                                <Position>
+                                                                    <WorldPosition x="61.892" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.0">
+                                                                <Position>
+                                                                    <WorldPosition x="62.9845" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.1">
+                                                                <Position>
+                                                                    <WorldPosition x="64.0729" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.2">
+                                                                <Position>
+                                                                    <WorldPosition x="65.1561" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.3">
+                                                                <Position>
+                                                                    <WorldPosition x="66.2326" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.4">
+                                                                <Position>
+                                                                    <WorldPosition x="67.3004" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.5">
+                                                                <Position>
+                                                                    <WorldPosition x="68.3578" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.6">
+                                                                <Position>
+                                                                    <WorldPosition x="69.4021" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.7">
+                                                                <Position>
+                                                                    <WorldPosition x="70.4308" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.8">
+                                                                <Position>
+                                                                    <WorldPosition x="71.441" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.9">
+                                                                <Position>
+                                                                    <WorldPosition x="72.4295" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.0">
+                                                                <Position>
+                                                                    <WorldPosition x="73.3934" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.1">
+                                                                <Position>
+                                                                    <WorldPosition x="74.3292" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.2">
+                                                                <Position>
+                                                                    <WorldPosition x="75.2335" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.3">
+                                                                <Position>
+                                                                    <WorldPosition x="76.1036" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.4">
+                                                                <Position>
+                                                                    <WorldPosition x="76.9386" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.5">
+                                                                <Position>
+                                                                    <WorldPosition x="77.7386" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.6">
+                                                                <Position>
+                                                                    <WorldPosition x="78.5036" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.7">
+                                                                <Position>
+                                                                    <WorldPosition x="79.2336" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.8">
+                                                                <Position>
+                                                                    <WorldPosition x="79.9286" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.9">
+                                                                <Position>
+                                                                    <WorldPosition x="80.5886" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.0">
+                                                                <Position>
+                                                                    <WorldPosition x="81.2136" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.1">
+                                                                <Position>
+                                                                    <WorldPosition x="81.8037" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.2">
+                                                                <Position>
+                                                                    <WorldPosition x="82.3587" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.3">
+                                                                <Position>
+                                                                    <WorldPosition x="82.8787" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.4">
+                                                                <Position>
+                                                                    <WorldPosition x="83.3637" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.5">
+                                                                <Position>
+                                                                    <WorldPosition x="83.8137" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.6">
+                                                                <Position>
+                                                                    <WorldPosition x="84.2287" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.7">
+                                                                <Position>
+                                                                    <WorldPosition x="84.6087" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.8">
+                                                                <Position>
+                                                                    <WorldPosition x="84.9087" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.1288" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.2688" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.3288" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.3288" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.3408" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.3639" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.3972" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.4396" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.49" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.5474" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.6105" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.6916" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.7905" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.9069" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.3">
+                                                                <Position>
+                                                                    <WorldPosition x="86.0405" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.4">
+                                                                <Position>
+                                                                    <WorldPosition x="86.1906" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.5">
+                                                                <Position>
+                                                                    <WorldPosition x="86.3564" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.6">
+                                                                <Position>
+                                                                    <WorldPosition x="86.5371" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.7">
+                                                                <Position>
+                                                                    <WorldPosition x="86.7315" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.8">
+                                                                <Position>
+                                                                    <WorldPosition x="86.9388" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.9">
+                                                                <Position>
+                                                                    <WorldPosition x="87.1585" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.0">
+                                                                <Position>
+                                                                    <WorldPosition x="87.3899" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.1">
+                                                                <Position>
+                                                                    <WorldPosition x="87.633" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.2">
+                                                                <Position>
+                                                                    <WorldPosition x="87.8875" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.3">
+                                                                <Position>
+                                                                    <WorldPosition x="88.1538" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.4">
+                                                                <Position>
+                                                                    <WorldPosition x="88.432" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.5">
+                                                                <Position>
+                                                                    <WorldPosition x="88.7225" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.6">
+                                                                <Position>
+                                                                    <WorldPosition x="89.0255" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.7">
+                                                                <Position>
+                                                                    <WorldPosition x="89.3416" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.8">
+                                                                <Position>
+                                                                    <WorldPosition x="89.6708" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.9">
+                                                                <Position>
+                                                                    <WorldPosition x="90.0137" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.0">
+                                                                <Position>
+                                                                    <WorldPosition x="90.3706" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.1">
+                                                                <Position>
+                                                                    <WorldPosition x="90.7416" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.2">
+                                                                <Position>
+                                                                    <WorldPosition x="91.127" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.3">
+                                                                <Position>
+                                                                    <WorldPosition x="91.527" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.4">
+                                                                <Position>
+                                                                    <WorldPosition x="91.9416" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.3709" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.6">
+                                                                <Position>
+                                                                    <WorldPosition x="92.8148" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.7">
+                                                                <Position>
+                                                                    <WorldPosition x="93.2732" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.8">
+                                                                <Position>
+                                                                    <WorldPosition x="93.7459" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.9">
+                                                                <Position>
+                                                                    <WorldPosition x="94.2328" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="10.0">
+                                                                <Position>
+                                                                    <WorldPosition x="94.7334" y="-1.75" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                        </Polyline>
+                                                    </Shape>
+                                                </Trajectory>
+                                            </TrajectoryRef>
+                                            <TimeReference>
+                                                <Timing domainAbsoluteRelative="absolute" scale="1.0" offset="0.0"/>
+                                            </TimeReference>
+                                            <TrajectoryFollowingMode followingMode="position"/>
+                                        </FollowTrajectoryAction>
+                                    </RoutingAction>
+                                </PrivateAction>
+                            </Action>
+                            <StartTrigger>
+                                <ConditionGroup>
+                                    <Condition name="start_ego" delay="0.0" conditionEdge="none">
+                                        <ByValueCondition>
+                                            <SimulationTimeCondition value="0.0" rule="greaterOrEqual"/>
+                                        </ByValueCondition>
+                                    </Condition>
+                                </ConditionGroup>
+                            </StartTrigger>
+                        </Event>
+                    </Maneuver>
+                </ManeuverGroup>
+                <ManeuverGroup name="mg_ped03" maximumExecutionCount="1">
+                    <Actors selectTriggeringEntities="false">
+                        <EntityRef entityRef="ped03"/>
+                    </Actors>
+                    <Maneuver name="man_ped03">
+                        <Event name="follow_ped03" priority="override" maximumExecutionCount="1">
+                            <Action name="act_follow_ped03">
+                                <PrivateAction>
+                                    <RoutingAction>
+                                        <FollowTrajectoryAction>
+                                            <TrajectoryRef>
+                                                <Trajectory name="traj_ped03" closed="false">
+                                                    <Shape>
+                                                        <Polyline>
+                                                            <Vertex time="3.0">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-7.75" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.071">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-7.61" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.143">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-7.47" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.214">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-7.33" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.286">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-7.19" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.357">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-7.05" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.429">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.91" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.77" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.571">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.63" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.643">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.49" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.714">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.35" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.786">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.21" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.857">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-6.07" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.929">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.93" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.0">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.79" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.071">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.65" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.143">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.51" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.214">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.37" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.286">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.23" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.357">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-5.09" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.429">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.95" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.81" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.571">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.67" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.643">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.53" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.714">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.39" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.786">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.25" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.857">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-4.11" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.929">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.97" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.0">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.83" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.071">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.69" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.143">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.55" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.214">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.41" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.286">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.27" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.357">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-3.13" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.429">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.99" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.85" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.571">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.71" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.643">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.57" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.714">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.43" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.786">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.29" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.857">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.15" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.929">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-2.01" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.0">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.87" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.071">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.73" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.143">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.59" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.214">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.45" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.286">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.31" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.357">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.17" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.429">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-1.03" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.89" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.571">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.75" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.643">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.61" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.714">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.47" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.786">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.33" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.857">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.19" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.929">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="-0.05" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.0">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.09" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.071">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.23" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.143">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.37" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.214">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.51" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.286">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.65" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.357">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.79" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.429">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="0.93" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.07" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.571">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.21" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.643">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.35" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.714">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.49" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.786">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.63" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.857">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.77" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.929">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="1.91" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.0">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.05" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.071">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.19" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.143">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.33" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.214">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.47" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.286">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.61" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.357">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.75" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.429">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="2.89" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.5">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="3.03" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.571">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="3.17" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.643">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="3.31" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.714">
+                                                                <Position>
+                                                                    <WorldPosition x="92.0" y="3.45" z="0.0" h="1.5708"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                        </Polyline>
+                                                    </Shape>
+                                                </Trajectory>
+                                            </TrajectoryRef>
+                                            <TimeReference>
+                                                <Timing domainAbsoluteRelative="absolute" scale="1.0" offset="0.0"/>
+                                            </TimeReference>
+                                            <TrajectoryFollowingMode followingMode="position"/>
+                                        </FollowTrajectoryAction>
+                                    </RoutingAction>
+                                </PrivateAction>
+                            </Action>
+                            <StartTrigger>
+                                <ConditionGroup>
+                                    <Condition name="start_ped03" delay="0.0" conditionEdge="none">
+                                        <ByValueCondition>
+                                            <SimulationTimeCondition value="2.999" rule="greaterOrEqual"/>
+                                        </ByValueCondition>
+                                    </Condition>
+                                </ConditionGroup>
+                            </StartTrigger>
+                        </Event>
+                    </Maneuver>
+                    <Maneuver name="man_appear_ped03">
+                        <Event name="appear_ped03" priority="parallel" maximumExecutionCount="1">
+                            <Action name="act_appear_ped03">
+                                <PrivateAction>
+                                    <TeleportAction>
+                                        <Position>
+                                            <WorldPosition x="92.0" y="-7.75" z="0.0" h="1.5708"/>
+                                        </Position>
+                                    </TeleportAction>
+                                </PrivateAction>
+                            </Action>
+                            <StartTrigger>
+                                <ConditionGroup>
+                                    <Condition name="start_appear_ped03" delay="0.0" conditionEdge="none">
+                                        <ByValueCondition>
+                                            <SimulationTimeCondition value="2.8" rule="greaterOrEqual"/>
+                                        </ByValueCondition>
+                                    </Condition>
+                                </ConditionGroup>
+                            </StartTrigger>
+                        </Event>
+                    </Maneuver>
+                    <Maneuver name="man_leave_ped03">
+                        <Event name="leave_ped03" priority="parallel" maximumExecutionCount="1">
+                            <Action name="act_leave_ped03">
+                                <PrivateAction>
+                                    <TeleportAction>
+                                        <Position>
+                                            <WorldPosition x="-1020.0" y="-1000.0" z="0.0" h="0.0"/>
+                                        </Position>
+                                    </TeleportAction>
+                                </PrivateAction>
+                            </Action>
+                            <StartTrigger>
+                                <ConditionGroup>
+                                    <Condition name="start_leave_ped03" delay="0.0" conditionEdge="none">
+                                        <ByValueCondition>
+                                            <SimulationTimeCondition value="8.814" rule="greaterOrEqual"/>
+                                        </ByValueCondition>
+                                    </Condition>
+                                </ConditionGroup>
+                            </StartTrigger>
+                        </Event>
+                    </Maneuver>
+                </ManeuverGroup>
+                <ManeuverGroup name="mg_parked03" maximumExecutionCount="1">
+                    <Actors selectTriggeringEntities="false">
+                        <EntityRef entityRef="parked03"/>
+                    </Actors>
+                    <Maneuver name="man_parked03">
+                        <Event name="follow_parked03" priority="override" maximumExecutionCount="1">
+                            <Action name="act_follow_parked03">
+                                <PrivateAction>
+                                    <RoutingAction>
+                                        <FollowTrajectoryAction>
+                                            <TrajectoryRef>
+                                                <Trajectory name="traj_parked03" closed="false">
+                                                    <Shape>
+                                                        <Polyline>
+                                                            <Vertex time="0.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="0.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="1.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="2.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="3.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="4.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="5.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="6.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="7.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="8.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.1">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.2">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.3">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.4">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.5">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.6">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.7">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.8">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="9.9">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                            <Vertex time="10.0">
+                                                                <Position>
+                                                                    <WorldPosition x="85.0" y="-5.35" z="0.0" h="0.0"/>
+                                                                </Position>
+                                                            </Vertex>
+                                                        </Polyline>
+                                                    </Shape>
+                                                </Trajectory>
+                                            </TrajectoryRef>
+                                            <TimeReference>
+                                                <Timing domainAbsoluteRelative="absolute" scale="1.0" offset="0.0"/>
+                                            </TimeReference>
+                                            <TrajectoryFollowingMode followingMode="position"/>
+                                        </FollowTrajectoryAction>
+                                    </RoutingAction>
+                                </PrivateAction>
+                            </Action>
+                            <StartTrigger>
+                                <ConditionGroup>
+                                    <Condition name="start_parked03" delay="0.0" conditionEdge="none">
+                                        <ByValueCondition>
+                                            <SimulationTimeCondition value="0.0" rule="greaterOrEqual"/>
+                                        </ByValueCondition>
+                                    </Condition>
+                                </ConditionGroup>
+                            </StartTrigger>
+                        </Event>
+                    </Maneuver>
+                </ManeuverGroup>
+                <StartTrigger>
+                    <ConditionGroup>
+                        <Condition name="act_start" delay="0.0" conditionEdge="none">
+                            <ByValueCondition>
+                                <SimulationTimeCondition value="0.0" rule="greaterOrEqual"/>
+                            </ByValueCondition>
+                        </Condition>
+                    </ConditionGroup>
+                </StartTrigger>
+                <StopTrigger/>
+            </Act>
+        </Story>
+        <StopTrigger>
+            <ConditionGroup>
+                <Condition name="stop" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                        <SimulationTimeCondition value="10.5" rule="greaterThan"/>
+                    </ByValueCondition>
+                </Condition>
+            </ConditionGroup>
+        </StopTrigger>
+    </Storyboard>
+</OpenSCENARIO>

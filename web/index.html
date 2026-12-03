@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real2Sim · Scenario Studio</title>
+  <link rel="icon" href="assets/vinfast-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/vinfast-logo.png" alt="VinFast" class="brand-logo" />
+      <div class="brand-sep"></div>
+      <div class="brand-text">
+        <div class="brand-title">Real2Sim <span>Scenario Studio</span></div>
+        <div class="brand-sub">Cảnh thật → OpenSCENARIO → Kiểm thử ADAS</div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="studio" role="tab">Studio</button>
+      <button class="tab" data-tab="pipeline" role="tab">Pipeline &amp; Phương pháp</button>
+    </nav>
+    <div class="top-right">
+      <label class="field">
+        <span>Cảnh</span>
+        <select id="sceneSelect"></select>
+      </label>
+      <span id="sourceBadge" class="badge"></span>
+    </div>
+  </header>
+
+  <main id="studio" class="studio">
+    <!-- ============ Viewport ============ -->
+    <section class="viewport card">
+      <div class="view-toolbar">
+        <div class="seg" id="viewSeg">
+          <button data-view="chase" class="active">Bám xe</button>
+          <button data-view="top">Nhìn từ trên</button>
+          <button data-view="free">Tự do</button>
+        </div>
+        <div class="seg" id="modeSeg" title="Ai lái xe chủ (ego)?">
+          <button data-mode="sut" class="active">Vòng kín · SUT</button>
+          <button data-mode="open">Vòng hở · Tài xế ghi lại</button>
+        </div>
+        <div class="layers">
+          <label><input type="checkbox" id="lyGhost" checked /> Quỹ đạo gốc</label>
+          <label><input type="checkbox" id="lyKey" checked /> Nhãn keyframe</label>
+          <label><input type="checkbox" id="lyLabels" checked /> Nhãn</label>
+          <label><input type="checkbox" id="lyCam" checked /> Camera thật</label>
+        </div>
+      </div>
+      <div id="view3d" class="view3d">
+        <div class="hud">
+          <div class="hud-gear"><span>P</span><span>R</span><span>N</span><span class="on">D</span></div>
+          <div class="hud-speed"><b id="hudSpeed">0</b><small>km/h</small></div>
+          <div class="hud-chips">
+            <span id="chipFcw" class="chip warn">FCW</span>
+            <span id="chipAeb" class="chip danger">AEB</span>
+          </div>
+          <div class="hud-kv"><span>TTC</span><b id="hudTtc">—</b></div>
+          <div class="hud-kv"><span>Khoảng cách</span><b id="hudGap">—</b></div>
+          <div class="hud-who" id="hudWho">SUT: ACC + AEB</div>
+        </div>
+        <div class="variant-banner" id="variantBanner"></div>
+        <figure class="campip" id="camPip" hidden>
+          <img id="camImg" alt="Ảnh camera trước thật từ nuScenes" />
+          <figcaption><span>CAM_FRONT · ảnh thật nuScenes</span><b id="camT">0.0 s</b></figcaption>
+        </figure>
+        <div id="viewFallback" class="view-fallback" hidden>Không tải được Three.js (cần Internet). Đang dùng chế độ 2D.</div>
+        <canvas id="bevFallback" hidden></canvas>
+      </div>
+      <div class="timeline">
+        <button id="playBtn" class="icon-btn" aria-label="Phát / dừng">▶</button>
+        <div class="tl-track">
+          <canvas id="tlMarks"></canvas>
+          <input type="range" id="tlSlider" min="0" max="1000" value="0" step="1" />
+        </div>
+        <div class="tl-time"><b id="tlNow">0.0</b> / <span id="tlEnd">0.0</span> s</div>
+        <select id="rateSel" class="rate">
+          <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option><option value="2">2×</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- ============ Plots ============ -->
+    <section class="plots card">
+      <div class="plot-head">
+        <h3>Tín hiệu theo thời gian</h3>
+        <div class="legend">
+          <span><i class="sw sw-sut"></i>SUT (vòng kín)</span>
+          <span><i class="sw sw-rec"></i>Tài xế ghi lại</span>
+        </div>
+      </div>
+      <div class="plot"><div class="plot-title">Tốc độ xe chủ <em>km/h</em></div><canvas id="plotSpeed"></canvas></div>
+      <div class="plot"><div class="plot-title">Gia tốc xe chủ <em>m/s²</em></div><canvas id="plotAccel"></canvas></div>
+      <div class="plot"><div class="plot-title">TTC tới xe then chốt <em>s</em></div><canvas id="plotTtc"></canvas></div>
+      <div class="plot"><div class="plot-title">Khoảng cách tới xe then chốt <em>m</em></div><canvas id="plotGap"></canvas></div>
+    </section>
+
+    <!-- ============ Side panel ============ -->
+    <aside class="side">
+      <div class="card result-card">
+        <div class="rc-top">
+          <div>
+            <div class="eyebrow" id="rcWhich">Cảnh gốc</div>
+            <div class="rc-title" id="rcTitle">—</div>
+          </div>
+          <div id="rcVerdict" class="verdict">—</div>
+        </div>
+        <div class="rc-grid">
+          <div><span>TTC nhỏ nhất</span><b id="rcTtc">—</b></div>
+          <div><span>Khoảng hở nhỏ nhất</span><b id="rcClear">—</b></div>
+          <div><span>Phanh mạnh nhất</span><b id="rcDecel">—</b></div>
+          <div><span>AEB kích hoạt</span><b id="rcAeb">—</b></div>
+          <div><span>Vòng hở (tài xế)</span><b id="rcOpen">—</b></div>
+          <div><span>esmini kiểm chứng</span><b id="rcEsmini">—</b></div>
+        </div>
+        <div class="rc-actions">
+          <a id="dlXosc" class="btn" download>⬇ .xosc</a>
+          <a id="dlXoscSut" class="btn ghost" download>⬇ .xosc (SUT)</a>
+          <a id="dlXodr" class="btn ghost" download>⬇ .xodr</a>
+          <a id="dlReport" class="btn ghost" target="_blank">report.json</a>
+          <button id="backBase" class="btn ghost" hidden>↺ Về cảnh gốc</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Ma trận biến thể</h3>
+          <span class="muted" id="famLabel"></span>
+        </div>
+        <div class="heat-wrap">
+          <div class="heat-y" id="heatY"></div>
+          <div>
+            <div class="heat" id="heat"></div>
+            <div class="heat-x" id="heatX"></div>
+          </div>
+        </div>
+        <div class="heat-legend" id="heatLegend"></div>
+        <div class="kpis" id="kpis"></div>
+        <p class="insight" id="insight"></p>
+        <div class="fidelity" id="fidelity"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Tình huống then chốt</h3><span class="muted">tự phát hiện</span></div>
+        <div id="interaction" class="interaction"></div>
+        <table class="rank" id="rankTable"></table>
+      </div>
+
+      <div class="card minimap-card">
+        <div class="card-head"><h3>Bản đồ cảnh</h3><span class="muted" id="mmInfo"></span></div>
+        <canvas id="minimap"></canvas>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ============ Pipeline / method tab ============ -->
+  <main id="pipeline" class="pipeline" hidden>
+    <section class="card pipe-hero">
+      <div>
+        <div class="eyebrow">Đề tài N3-09B · Cohort 5A</div>
+        <h1>Biến một tình huống thật thành hàng chục bài kiểm thử ADAS</h1>
+        <p>Lấy quỹ đạo đã gán nhãn của xe và người trong nuScenes, dựng lại thành kịch bản chuẩn
+          <b>OpenSCENARIO 1.3</b> chạy được trong esmini/CARLA, tự tìm khoảnh khắc nguy hiểm nhất rồi
+          sinh biến thể khó hơn quanh đúng khoảnh khắc đó — và chấm luôn một hệ ACC + AEB trên từng biến thể.</p>
+      </div>
+      <div class="hero-kpis" id="heroKpis"></div>
+    </section>
+
+    <section class="pipe-steps">
+      <div class="step card"><span class="n">1</span><h4>Trích xuất</h4><p>Ego-pose + cuboid theo <code>instance_token</code> ở mỗi keyframe 2 Hz.</p><code class="mod">extract.py</code></div>
+      <div class="step card"><span class="n">2</span><h4>Làm mượt</h4><p>Spline bậc 3 lên 10 Hz, unwrap yaw, khử rung nhãn.</p><code class="mod">smooth.py</code></div>
+      <div class="step card"><span class="n">3</span><h4>Dựng đường</h4><p>Hệ toạ độ cục bộ theo hướng ego + OpenDRIVE <code>.xodr</code>.</p><code class="mod">road.py</code></div>
+      <div class="step card"><span class="n">4</span><h4>Xuất kịch bản</h4><p><code>FollowTrajectory</code> + Polyline có thời gian tuyệt đối.</p><code class="mod">export_xosc.py</code></div>
+      <div class="step card"><span class="n">5</span><h4>Tìm tình huống</h4><p>Xếp hạng theo TTC & time-headway, phân loại: tạt đầu / phanh / qua đường.</p><code class="mod">analysis.py</code></div>
+      <div class="step card"><span class="n">6</span><h4>Sinh biến thể</h4><p>Lưới 5×5 tham số neo vào thời điểm sự kiện, sửa trong hệ toạ độ ego.</p><code class="mod">variants.py</code></div>
+      <div class="step card"><span class="n">7</span><h4>Lọc hợp lệ</h4><p>Giới hạn gia tốc/tốc độ/yaw-rate theo loại, không chồng lấn mới.</p><code class="mod">validate.py</code></div>
+      <div class="step card"><span class="n">8</span><h4>Kiểm thử vòng kín</h4><p>Thay tài xế bằng SUT (IDM-ACC + FCW + AEB) → ĐẠT / AEB / VA CHẠM.</p><code class="mod">sut.py</code></div>
+    </section>
+
+    <section class="pipe-grid">
+      <div class="card">
+        <h3>Vì sao cần vòng kín?</h3>
+        <p>Phát lại vòng hở giữ nguyên hành vi tài xế đã ghi, nên khi biến thể làm xe phía trước phanh gấp hơn,
+          xe chủ vẫn lao tới như cũ — báo "va chạm" dù một hệ ADAS thật sẽ phanh kịp. Bảng dưới so sánh trên từng cảnh.</p>
+        <table class="cmp" id="cmpTable"></table>
+      </div>
+      <div class="card">
+        <h3>Thước đo</h3>
+        <ul class="metrics">
+          <li><b>Độ trung thực phát lại</b> — sai số vị trí giữa log esmini và nhãn gốc 2 Hz (trước làm mượt), cùng ADE/FDE so với quỹ đạo 10 Hz.</li>
+          <li><b>Kiểm chứng độc lập</b> — bộ phát hiện va chạm của esmini chạy lại mọi biến thể (vòng hở và vòng kín) và so với kết luận của pipeline.</li>
+          <li><b>Tỉ lệ biến thể hợp lệ</b> — qua bộ lọc động học & chồng lấn.</li>
+          <li><b>Mức nguy hiểm</b> — TTC nhỏ nhất, time-headway, có va chạm hay không.</li>
+          <li><b>Kết quả SUT</b> — ĐẠT (ACC tự xử lý) · AEB (phải phanh khẩn cấp) · VA CHẠM.</li>
+          <li><b>Ranh giới an toàn</b> — vùng tham số nơi SUT chuyển từ ĐẠT sang VA CHẠM.</li>
+        </ul>
+        <h3>Giới hạn hiện tại</h3>
+        <ul class="metrics muted-list">
+          <li>Đường là "sân khấu" thẳng; v2 dựng lane thật từ nuScenes map-expansion.</li>
+          <li>SUT tham chiếu chỉ điều khiển dọc; ego giữ đúng đường đi đã ghi.</li>
+          <li>Cảnh tổng hợp chỉ dùng để phát triển — kết quả trình bày dùng nuScenes-mini.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

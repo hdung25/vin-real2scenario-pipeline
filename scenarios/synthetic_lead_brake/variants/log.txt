@@ -1,0 +1,152 @@
+esmini GIT REV: v3.12.1-0-b776510d
+esmini GIT TAG: v3.12.1
+esmini GIT BRANCH: tags/v3.12.1^0
+esmini BUILD VERSION: 6502
+[] [info] Loaded D:\real2sim\scenarios\synthetic_lead_brake\variants\synthetic_lead_brake_v019_sut.xosc
+[2026-11-26 12:48:33]
+[] [info] Player options: --osc D:\real2sim\scenarios\synthetic_lead_brake\variants\synthetic_lead_brake_v019_sut.xosc --camera_mode orbit --csv_logger D:\real2sim\scenarios\synthetic_lead_brake\variants\synthetic_lead_brake_v019_sut.csv --collision --disable_stdout --fixed_timestep 0.05 --ground_plane auto --headless --info_text 1 --logfile_path log.txt --log_level info --text_scale 1.0 --traj_filter 0.1 --light_mode auto 
+[] [info] Run simulation decoupled from realtime, with fixed timestep: 0.05
+[] [info] Generated seed 2947571900
+[] [info] Loading D:/real2sim/scenarios/synthetic_lead_brake/variants/synthetic_lead_brake_v019_sut.xosc (v1.3)
+[] [info] 0 variables
+[] [info] Loaded OpenDRIVE: ../road.xodr
+[] [info] Non zero vehicle rear axle x offset: 1.22 found for ego. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_white.osgb:
+[] [info]   car_white.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/./car_white.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_white.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/../models/./car_white.osgb
+[] [warn] 3D model car_white.osgb not located, using specified file path
+[] [info] Assigned 3D model car_white.osgb to vehicle ego
+[] [info] Add and deactivate new object "ego" (id 0)
+[] [info] Non zero vehicle rear axle x offset: 1.41 found for lead02. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle lead02
+[] [info] Add and deactivate new object "lead02" (id 1)
+[] [info] Non zero vehicle rear axle x offset: 1.32 found for adj02. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle adj02
+[] [info] Add and deactivate new object "adj02" (id 2)
+[] [info] Non zero vehicle rear axle x offset: 2.85 found for truck02. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_lead_brake/variants/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle truck02
+[] [info] Add and deactivate new object "truck02" (id 3)
+[] [info] 0 parameters
+[0.000] [info] Log all vehicle data in csv file
+[0.000] [info] Init ego TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ego New position:
+[0.000] [info] Pos(30.00, -1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -1 s 30.00 offset -0.00 t -1.75
+[0.000] [info] Init ego TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init lead02 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] lead02 New position:
+[0.000] [info] Pos(56.00, -1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -1 s 56.00 offset -0.00 t -1.75
+[0.000] [info] Init lead02 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init adj02 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] adj02 New position:
+[0.000] [info] Pos(35.00, 1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId 1 s 35.00 offset 0.00 t 1.75
+[0.000] [info] Init adj02 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init truck02 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] truck02 New position:
+[0.000] [info] Pos(10.00, -5.35, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -2 s 10.00 offset -0.10 t -5.35
+[0.000] [info] Init truck02 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] storyBoard initState -> startTransition -> runningState
+[0.000] [info] replay initState -> startTransition -> runningState
+[0.000] [info] replay_act initState -> initToStandbyTransition -> standbyState
+[0.000] [info] act_start: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] act_start: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] replay_act standbyState -> startTransition -> runningState
+[0.000] [info] mg_ego initState -> startTransition -> runningState
+[0.000] [info] man_ego initState -> startTransition -> runningState
+[0.000] [info] follow_ego initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_lead02 initState -> startTransition -> runningState
+[0.000] [info] man_lead02 initState -> startTransition -> runningState
+[0.000] [info] follow_lead02 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_adj02 initState -> startTransition -> runningState
+[0.000] [info] man_adj02 initState -> startTransition -> runningState
+[0.000] [info] follow_adj02 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_truck02 initState -> startTransition -> runningState
+[0.000] [info] man_truck02 initState -> startTransition -> runningState
+[0.000] [info] follow_truck02 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] start_ego: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_ego: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_ego standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_ego initState -> startTransition -> runningState
+[0.000] [info] start_lead02: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_lead02: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_lead02 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_lead02 initState -> startTransition -> runningState
+[0.000] [info] start_adj02: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_adj02: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_adj02 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_adj02 initState -> startTransition -> runningState
+[0.000] [info] start_truck02: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_truck02: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_truck02 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_truck02 initState -> startTransition -> runningState
+[14.000] [info] act_follow_ego runningState -> endTransition -> completeState
+[14.000] [info] follow_ego complete after 1 execution
+[14.000] [info] follow_ego runningState -> endTransition -> completeState
+[14.000] [info] man_ego runningState -> endTransition -> completeState
+[14.000] [info] mg_ego complete after 1 execution
+[14.000] [info] mg_ego runningState -> endTransition -> completeState
+[14.000] [info] act_follow_lead02 runningState -> endTransition -> completeState
+[14.000] [info] follow_lead02 complete after 1 execution
+[14.000] [info] follow_lead02 runningState -> endTransition -> completeState
+[14.000] [info] man_lead02 runningState -> endTransition -> completeState
+[14.000] [info] mg_lead02 complete after 1 execution
+[14.000] [info] mg_lead02 runningState -> endTransition -> completeState
+[14.000] [info] act_follow_adj02 runningState -> endTransition -> completeState
+[14.000] [info] follow_adj02 complete after 1 execution
+[14.000] [info] follow_adj02 runningState -> endTransition -> completeState
+[14.000] [info] man_adj02 runningState -> endTransition -> completeState
+[14.000] [info] mg_adj02 complete after 1 execution
+[14.000] [info] mg_adj02 runningState -> endTransition -> completeState
+[14.000] [info] act_follow_truck02 runningState -> endTransition -> completeState
+[14.000] [info] follow_truck02 complete after 1 execution
+[14.000] [info] follow_truck02 runningState -> endTransition -> completeState
+[14.000] [info] man_truck02 runningState -> endTransition -> completeState
+[14.000] [info] mg_truck02 complete after 1 execution
+[14.000] [info] mg_truck02 runningState -> endTransition -> completeState
+[14.000] [info] replay_act runningState -> endTransition -> completeState
+[14.000] [info] replay runningState -> endTransition -> completeState
+[14.550] [info] stop: true, delay: 0.00, 14.5500 > 14.5000, edge: none
+[14.550] [info] Trigger /------------------------------------------------
+[14.550] [info] Group 0:
+[14.550] [info] stop: true
+[14.550] [info] Trigger  ------------------------------------------------/
+[14.550] [info] storyBoard runningState -> stopTransition -> completeState
+[14.550] [info] Closing

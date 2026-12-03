@@ -1,0 +1,1030 @@
+{
+ "scene": "scene-1077",
+ "source": "nuscenes:scene-1077",
+ "agents": 53,
+ "agents_total": 56,
+ "duration_s": 19.9,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "ed634e83",
+  "category": "car",
+  "min_ttc": 31.0,
+  "t_min_ttc": 13.7,
+  "min_thw": 1.2,
+  "min_gap": 12.17,
+  "risk_s": 2.4,
+  "type": "lead_brake",
+  "t_event": 4.3
+ },
+ "ranking": [
+  {
+   "id": "ed634e83",
+   "category": "car",
+   "min_ttc": 31.0,
+   "t_min_ttc": 13.7,
+   "min_thw": 1.2,
+   "min_gap": 12.17,
+   "risk_s": 2.4,
+   "type": "lead_brake",
+   "t_event": 4.3
+  },
+  {
+   "id": "001e8066",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "00d5f1e6",
+   "category": "bus",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "041b9e3a",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "0915c23a",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "0fb3d6d2",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "124d05dc",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "1ab61111",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": null,
+   "min_clearance": 5.7,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 420.32,
+   "fcw": false,
+   "aeb": false,
+   "first_aeb_t": null,
+   "max_decel": 0.84,
+   "collision": false,
+   "min_clearance": 5.7,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "PASS"
+  }
+ },
+ "variants": [
+  {
+   "name": "scene-1077_v000",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.0,
+   "onset_shift_s": -1.0,
+   "p1": 1.0,
+   "p2": -1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 13.4
+   },
+   "sut": {
+    "min_ttc": 35.69,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.83,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-1077_v000.xosc",
+   "xosc_sut": "variants/scene-1077_v000_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": true
+   }
+  },
+  {
+   "name": "scene-1077_v001",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.0,
+   "onset_shift_s": -0.5,
+   "p1": 1.0,
+   "p2": -0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.3
+   },
+   "sut": {
+    "min_ttc": 31.58,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.83,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-1077_v001.xosc",
+   "xosc_sut": "variants/scene-1077_v001_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": true
+   }
+  },
+  {
+   "name": "scene-1077_v002",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.0,
+   "onset_shift_s": 0.0,
+   "p1": 1.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 5.7,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 420.32,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.84,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-1077_v002.xosc",
+   "xosc_sut": "variants/scene-1077_v002_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": true
+   }
+  },
+  {
+   "name": "scene-1077_v003",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.0,
+   "onset_shift_s": 0.5,
+   "p1": 1.0,
+   "p2": 0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 5.7,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": null,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.83,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-1077_v003.xosc",
+   "xosc_sut": "variants/scene-1077_v003_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-1077_v004",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.0,
+   "onset_shift_s": 1.0,
+   "p1": 1.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 5.7,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": null,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.83,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-1077_v004.xosc",
+   "xosc_sut": "variants/scene-1077_v004_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-1077_v005",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.5,
+   "onset_shift_s": -1.0,
+   "p1": 1.5,
+   "p2": -1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 10.3 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.8
+   },
+   "sut": {
+    "min_ttc": 5.56,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.36,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v006",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.5,
+   "onset_shift_s": -0.5,
+   "p1": 1.5,
+   "p2": -0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 10.3 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.8
+   },
+   "sut": {
+    "min_ttc": 5.46,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.18,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v007",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.5,
+   "onset_shift_s": 0.0,
+   "p1": 1.5,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 10.2 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 13.1
+   },
+   "sut": {
+    "min_ttc": 6.66,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.2,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v008",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.5,
+   "onset_shift_s": 0.5,
+   "p1": 1.5,
+   "p2": 0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 10.3 > 9.0"
+   ],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 0.44,
+    "min_clearance": 2.04,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 10.45,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.83,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v009",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 1.5,
+   "onset_shift_s": 1.0,
+   "p1": 1.5,
+   "p2": 1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 10.3 > 9.0"
+   ],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 0.11,
+    "min_clearance": 0.61,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 13.23,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.83,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v010",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.0,
+   "onset_shift_s": -1.0,
+   "p1": 2.0,
+   "p2": -1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 13.7 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 7.2
+   },
+   "sut": {
+    "min_ttc": 2.16,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.78,
+    "collision": false,
+    "min_clearance": 3.0,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v011",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.0,
+   "onset_shift_s": -0.5,
+   "p1": 2.0,
+   "p2": -0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 13.7 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 7.4
+   },
+   "sut": {
+    "min_ttc": 2.17,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.74,
+    "collision": false,
+    "min_clearance": 3.25,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v012",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.0,
+   "onset_shift_s": 0.0,
+   "p1": 2.0,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 13.7 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 10.2
+   },
+   "sut": {
+    "min_ttc": 1.98,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.25,
+    "collision": false,
+    "min_clearance": 4.33,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v013",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.0,
+   "onset_shift_s": 0.5,
+   "p1": 2.0,
+   "p2": 0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 13.7 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 13.9
+   },
+   "sut": {
+    "min_ttc": 2.67,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.56,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v014",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.0,
+   "onset_shift_s": 1.0,
+   "p1": 2.0,
+   "p2": 1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 13.7 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 13.9
+   },
+   "sut": {
+    "min_ttc": 2.56,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.63,
+    "collision": false,
+    "min_clearance": 5.7,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v015",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.5,
+   "onset_shift_s": -1.0,
+   "p1": 2.5,
+   "p2": -1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 17.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 6.3
+   },
+   "sut": {
+    "min_ttc": 2.24,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.59,
+    "collision": false,
+    "min_clearance": 2.81,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v016",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.5,
+   "onset_shift_s": -0.5,
+   "p1": 2.5,
+   "p2": -0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 17.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 6.6
+   },
+   "sut": {
+    "min_ttc": 2.25,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.34,
+    "collision": false,
+    "min_clearance": 3.13,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v017",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.5,
+   "onset_shift_s": 0.0,
+   "p1": 2.5,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 17.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.5
+   },
+   "sut": {
+    "min_ttc": 2.0,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.39,
+    "collision": false,
+    "min_clearance": 3.35,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v018",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.5,
+   "onset_shift_s": 0.5,
+   "p1": 2.5,
+   "p2": 0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 17.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 11.4
+   },
+   "sut": {
+    "min_ttc": 1.97,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.62,
+    "collision": false,
+    "min_clearance": 3.54,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v019",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.5,
+   "onset_shift_s": 1.0,
+   "p1": 2.5,
+   "p2": 1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 17.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 11.6
+   },
+   "sut": {
+    "min_ttc": 1.95,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.67,
+    "collision": false,
+    "min_clearance": 3.62,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v020",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.9,
+   "onset_shift_s": -1.0,
+   "p1": 2.9,
+   "p2": -1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 19.8 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 5.9
+   },
+   "sut": {
+    "min_ttc": 1.92,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.44,
+    "collision": false,
+    "min_clearance": 2.89,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v021",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.9,
+   "onset_shift_s": -0.5,
+   "p1": 2.9,
+   "p2": -0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 19.8 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 6.2
+   },
+   "sut": {
+    "min_ttc": 1.99,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.15,
+    "collision": false,
+    "min_clearance": 2.97,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v022",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.9,
+   "onset_shift_s": 0.0,
+   "p1": 2.9,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 19.8 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 7.7
+   },
+   "sut": {
+    "min_ttc": 2.14,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.91,
+    "collision": false,
+    "min_clearance": 3.19,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v023",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.9,
+   "onset_shift_s": 0.5,
+   "p1": 2.9,
+   "p2": 0.5,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 19.9 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 10.1
+   },
+   "sut": {
+    "min_ttc": 1.99,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.06,
+    "collision": false,
+    "min_clearance": 3.23,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "scene-1077_v024",
+   "family": "lead_brake",
+   "agent": "ed634e83",
+   "brake_scale": 2.9,
+   "onset_shift_s": 1.0,
+   "p1": 2.9,
+   "p2": 1.0,
+   "valid": false,
+   "issues": [
+    "ed634e83: |accel| 19.9 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 10.4
+   },
+   "sut": {
+    "min_ttc": 2.0,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 2.94,
+    "collision": false,
+    "min_clearance": 3.29,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  }
+ ],
+ "replay": {
+  "ade_mean": 0.001,
+  "fde_mean": 0.0,
+  "max": 0.098,
+  "entities": {
+   "ego": 0.132,
+   "001e8066": 0.136,
+   "00d5f1e6": 0.092,
+   "041b9e3a": 0.17,
+   "0915c23a": 0.203,
+   "0fb3d6d2": 0.137,
+   "124d05dc": 0.091,
+   "1ab61111": 0.208,
+   "22d4f74b": 0.098,
+   "26a45222": 0.173,
+   "29aa228a": 0.097,
+   "2d98a495": 121.023,
+   "303f4eb8": 0.169,
+   "38fdf31a": 78.548,
+   "437fe13d": 0.215,
+   "4584401b": 0.108,
+   "46b5bbee": 0.174,
+   "4d889771": 0.161,
+   "4e605b16": 0.205,
+   "507b9edf": 0.117,
+   "51032ace": 0.12,
+   "553e5569": 0.184,
+   "5f11c174": 0.094,
+   "639197f3": 0.124,
+   "6cec6965": 0.625,
+   "6f69fb2e": 0.109,
+   "70b3ed49": 0.233,
+   "75d67664": 0.202,
+   "7bb459d7": 0.076,
+   "7c026894": 0.182,
+   "899ad29a": 0.038,
+   "8ec0a6ae": 0.083,
+   "9091a580": 0.038,
+   "93b97027": 0.299,
+   "9d593027": 0.082,
+   "9fa1ed5c": 0.122,
+   "a91020ac": 0.017,
+   "ab78cec1": 0.062,
+   "b3551ff1": 0.201,
+   "b51a3d3c": 269.188,
+   "b7dfd81d": 0.029,
+   "b8ee9c66": 0.129,
+   "ba1b0f1e": 0.125,
+   "c3cd792e": 0.117,
+   "c53868c7": 0.114,
+   "c67476b6": 0.17,
+   "c69ecef7": 0.161,
+   "c971dcee": 1.627,
+   "cc75c650": 0.166,
+   "cecaf6c9": 0.181,
+   "d3c398e8": 0.157,
+   "ed634e83": 0.128,
+   "f8cdbed0": 0.013,
+   "f8feea7f": 0.017
+  },
+  "keyframe_mean_m": 7.307,
+  "keyframe_p95_m": 0.567,
+  "keyframes": 778
+ },
+ "summary": {
+  "variants_total": 25,
+  "variants_valid": 5,
+  "open_loop_collisions": 2,
+  "sut_pass": 5,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.001,
+  "keyframe_err_m": 7.307,
+  "esmini_agreement": "7/10"
+ }
+}

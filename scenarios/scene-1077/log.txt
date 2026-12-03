@@ -1,0 +1,1739 @@
+esmini GIT REV: v3.12.1-0-b776510d
+esmini GIT TAG: v3.12.1
+esmini GIT BRANCH: tags/v3.12.1^0
+esmini BUILD VERSION: 6502
+[] [info] Loaded D:\real2sim\scenarios\scene-1077\scene.xosc
+[2026-11-26 12:41:40]
+[] [info] Player options: --osc D:\real2sim\scenarios\scene-1077\scene.xosc --camera_mode orbit --csv_logger D:\real2sim\scenarios\scene-1077\replay.csv --collision --disable_stdout --fixed_timestep 0.05 --ground_plane auto --headless --info_text 1 --logfile_path log.txt --log_level info --text_scale 1.0 --traj_filter 0.1 --light_mode auto 
+[] [info] Run simulation decoupled from realtime, with fixed timestep: 0.05
+[] [info] Generated seed 4168951070
+[] [info] Loading D:/real2sim/scenarios/scene-1077/scene.xosc (v1.3)
+[] [info] 0 variables
+[] [info] Loaded OpenDRIVE: road.xodr
+[] [info] Non zero vehicle rear axle x offset: 1.22 found for ego. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_white.osgb:
+[] [info]   car_white.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_white.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_white.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_white.osgb
+[] [warn] 3D model car_white.osgb not located, using specified file path
+[] [info] Assigned 3D model car_white.osgb to vehicle ego
+[] [info] Add and deactivate new object "ego" (id 0)
+[] [info] Non zero vehicle rear axle x offset: 1.40 found for 001e8066. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 001e8066
+[] [info] Add and deactivate new object "001e8066" (id 1)
+[] [info] Non zero vehicle rear axle x offset: 3.81 found for 00d5f1e6. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 00d5f1e6
+[] [info] Add and deactivate new object "00d5f1e6" (id 2)
+[] [info] Non zero vehicle rear axle x offset: 1.46 found for 041b9e3a. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 041b9e3a
+[] [info] Add and deactivate new object "041b9e3a" (id 3)
+[] [info] Non zero vehicle rear axle x offset: 1.46 found for 0915c23a. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 0915c23a
+[] [info] Add and deactivate new object "0915c23a" (id 4)
+[] [info] Non zero vehicle rear axle x offset: 1.53 found for 0fb3d6d2. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 0fb3d6d2
+[] [info] Add and deactivate new object "0fb3d6d2" (id 5)
+[] [info] Non zero vehicle rear axle x offset: 1.47 found for 124d05dc. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 124d05dc
+[] [info] Add and deactivate new object "124d05dc" (id 6)
+[] [info] Non zero vehicle rear axle x offset: 1.42 found for 1ab61111. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 1ab61111
+[] [info] Add and deactivate new object "1ab61111" (id 7)
+[] [info] Non zero vehicle rear axle x offset: 1.40 found for 22d4f74b. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 22d4f74b
+[] [info] Add and deactivate new object "22d4f74b" (id 8)
+[] [info] Non zero vehicle rear axle x offset: 1.45 found for 26a45222. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 26a45222
+[] [info] Add and deactivate new object "26a45222" (id 9)
+[] [info] Non zero vehicle rear axle x offset: 1.36 found for 29aa228a. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 29aa228a
+[] [info] Add and deactivate new object "29aa228a" (id 10)
+[] [info] Non zero vehicle rear axle x offset: 1.42 found for 2d98a495. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 2d98a495
+[] [info] Add and deactivate new object "2d98a495" (id 11)
+[] [info] Non zero vehicle rear axle x offset: 1.48 found for 303f4eb8. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 303f4eb8
+[] [info] Add and deactivate new object "303f4eb8" (id 12)
+[] [info] Non zero vehicle rear axle x offset: 1.46 found for 38fdf31a. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 38fdf31a
+[] [info] Add and deactivate new object "38fdf31a" (id 13)
+[] [info] Non zero vehicle rear axle x offset: 1.37 found for 437fe13d. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 437fe13d
+[] [info] Add and deactivate new object "437fe13d" (id 14)
+[] [info] Non zero vehicle rear axle x offset: 1.38 found for 4584401b. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 4584401b
+[] [info] Add and deactivate new object "4584401b" (id 15)
+[] [info] Non zero vehicle rear axle x offset: 1.41 found for 46b5bbee. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 46b5bbee
+[] [info] Add and deactivate new object "46b5bbee" (id 16)
+[] [info] Non zero vehicle rear axle x offset: 1.46 found for 4d889771. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 4d889771
+[] [info] Add and deactivate new object "4d889771" (id 17)
+[] [info] Non zero vehicle rear axle x offset: 1.41 found for 4e605b16. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 4e605b16
+[] [info] Add and deactivate new object "4e605b16" (id 18)
+[] [info] Non zero vehicle rear axle x offset: 1.41 found for 507b9edf. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 507b9edf
+[] [info] Add and deactivate new object "507b9edf" (id 19)
+[] [info] Non zero vehicle rear axle x offset: 1.38 found for 51032ace. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 51032ace
+[] [info] Add and deactivate new object "51032ace" (id 20)
+[] [info] Non zero vehicle rear axle x offset: 1.42 found for 553e5569. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 553e5569
+[] [info] Add and deactivate new object "553e5569" (id 21)
+[] [info] Non zero vehicle rear axle x offset: 1.37 found for 5f11c174. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 5f11c174
+[] [info] Add and deactivate new object "5f11c174" (id 22)
+[] [info] Non zero vehicle rear axle x offset: 1.56 found for 639197f3. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 639197f3
+[] [info] Add and deactivate new object "639197f3" (id 23)
+[] [info] Non zero vehicle rear axle x offset: 1.39 found for 6cec6965. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 6cec6965
+[] [info] Add and deactivate new object "6cec6965" (id 24)
+[] [info] Non zero vehicle rear axle x offset: 1.48 found for 6f69fb2e. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 6f69fb2e
+[] [info] Add and deactivate new object "6f69fb2e" (id 25)
+[] [info] Non zero vehicle rear axle x offset: 1.46 found for 70b3ed49. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 70b3ed49
+[] [info] Add and deactivate new object "70b3ed49" (id 26)
+[] [info] Non zero vehicle rear axle x offset: 0.63 found for 75d67664. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file mc.osgb:
+[] [info]   mc.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./mc.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./mc.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./mc.osgb
+[] [warn] 3D model mc.osgb not located, using specified file path
+[] [info] Assigned 3D model mc.osgb to vehicle 75d67664
+[] [info] Add and deactivate new object "75d67664" (id 27)
+[] [info] Non zero vehicle rear axle x offset: 1.32 found for 7bb459d7. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 7bb459d7
+[] [info] Add and deactivate new object "7bb459d7" (id 28)
+[] [info] Non zero vehicle rear axle x offset: 1.45 found for 7c026894. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 7c026894
+[] [info] Add and deactivate new object "7c026894" (id 29)
+[] [info] Non zero vehicle rear axle x offset: 1.35 found for 899ad29a. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 899ad29a
+[] [info] Add and deactivate new object "899ad29a" (id 30)
+[] [info] Non zero vehicle rear axle x offset: 1.33 found for 8ec0a6ae. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 8ec0a6ae
+[] [info] Add and deactivate new object "8ec0a6ae" (id 31)
+[] [info] Non zero vehicle rear axle x offset: 1.58 found for 9091a580. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 9091a580
+[] [info] Add and deactivate new object "9091a580" (id 32)
+[] [info] Non zero vehicle rear axle x offset: 1.51 found for 93b97027. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 93b97027
+[] [info] Add and deactivate new object "93b97027" (id 33)
+[] [info] Non zero vehicle rear axle x offset: 1.40 found for 9d593027. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 9d593027
+[] [info] Add and deactivate new object "9d593027" (id 34)
+[] [info] Non zero vehicle rear axle x offset: 1.36 found for 9fa1ed5c. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle 9fa1ed5c
+[] [info] Add and deactivate new object "9fa1ed5c" (id 35)
+[] [info] Non zero vehicle rear axle x offset: 1.23 found for a91020ac. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle a91020ac
+[] [info] Add and deactivate new object "a91020ac" (id 36)
+[] [info] Non zero vehicle rear axle x offset: 1.40 found for ab78cec1. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle ab78cec1
+[] [info] Add and deactivate new object "ab78cec1" (id 37)
+[] [info] Non zero vehicle rear axle x offset: 1.47 found for b3551ff1. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle b3551ff1
+[] [info] Add and deactivate new object "b3551ff1" (id 38)
+[] [info] Non zero vehicle rear axle x offset: 1.74 found for b51a3d3c. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle b51a3d3c
+[] [info] Add and deactivate new object "b51a3d3c" (id 39)
+[] [info] Non zero vehicle rear axle x offset: 1.37 found for b7dfd81d. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle b7dfd81d
+[] [info] Add and deactivate new object "b7dfd81d" (id 40)
+[] [info] Non zero vehicle rear axle x offset: 1.45 found for b8ee9c66. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle b8ee9c66
+[] [info] Add and deactivate new object "b8ee9c66" (id 41)
+[] [info] Non zero vehicle rear axle x offset: 1.45 found for ba1b0f1e. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle ba1b0f1e
+[] [info] Add and deactivate new object "ba1b0f1e" (id 42)
+[] [info] Non zero vehicle rear axle x offset: 1.57 found for c3cd792e. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle c3cd792e
+[] [info] Add and deactivate new object "c3cd792e" (id 43)
+[] [info] Non zero vehicle rear axle x offset: 1.44 found for c53868c7. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle c53868c7
+[] [info] Add and deactivate new object "c53868c7" (id 44)
+[] [info] Non zero vehicle rear axle x offset: 1.44 found for c67476b6. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle c67476b6
+[] [info] Add and deactivate new object "c67476b6" (id 45)
+[] [info] Non zero vehicle rear axle x offset: 1.49 found for c69ecef7. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle c69ecef7
+[] [info] Add and deactivate new object "c69ecef7" (id 46)
+[] [info] Non zero vehicle rear axle x offset: 1.54 found for c971dcee. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle c971dcee
+[] [info] Add and deactivate new object "c971dcee" (id 47)
+[] [info] Non zero vehicle rear axle x offset: 1.33 found for cc75c650. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle cc75c650
+[] [info] Add and deactivate new object "cc75c650" (id 48)
+[] [info] Non zero vehicle rear axle x offset: 1.41 found for cecaf6c9. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle cecaf6c9
+[] [info] Add and deactivate new object "cecaf6c9" (id 49)
+[] [info] Non zero vehicle rear axle x offset: 1.49 found for d3c398e8. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle d3c398e8
+[] [info] Add and deactivate new object "d3c398e8" (id 50)
+[] [info] Non zero vehicle rear axle x offset: 1.37 found for ed634e83. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle ed634e83
+[] [info] Add and deactivate new object "ed634e83" (id 51)
+[] [info] Non zero vehicle rear axle x offset: 1.39 found for f8cdbed0. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle f8cdbed0
+[] [info] Add and deactivate new object "f8cdbed0" (id 52)
+[] [info] Non zero vehicle rear axle x offset: 1.90 found for f8feea7f. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/scene-1077/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle f8feea7f
+[] [info] Add and deactivate new object "f8feea7f" (id 53)
+[] [info] 0 parameters
+[0.000] [info] Log all vehicle data in csv file
+[0.000] [info] Init ego TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ego New position:
+[0.000] [info] Pos(30.00, -1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -1 s 30.00 offset -0.00 t -1.75
+[0.000] [info] Init ego TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 001e8066 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 001e8066 New position:
+[0.000] [info] Pos(-1020.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 001e8066 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 00d5f1e6 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 00d5f1e6 New position:
+[0.000] [info] Pos(-1040.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 00d5f1e6 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 041b9e3a TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 041b9e3a New position:
+[0.000] [info] Pos(-1060.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 041b9e3a TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 0915c23a TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 0915c23a New position:
+[0.000] [info] Pos(-1080.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 0915c23a TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 0fb3d6d2 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 0fb3d6d2 New position:
+[0.000] [info] Pos(41.73, -12.52, 0.00) Rot(3.56, 0.00, 0.00) roadId 0 laneId -4 s 41.73 offset -0.27 t -12.52
+[0.000] [info] Init 0fb3d6d2 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 124d05dc TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 124d05dc New position:
+[0.000] [info] Pos(-1120.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 124d05dc TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 1ab61111 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 1ab61111 New position:
+[0.000] [info] Pos(-1140.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 1ab61111 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 22d4f74b TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 22d4f74b New position:
+[0.000] [info] Pos(-1160.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 22d4f74b TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 26a45222 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 26a45222 New position:
+[0.000] [info] Pos(-1180.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 26a45222 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 29aa228a TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 29aa228a New position:
+[0.000] [info] Pos(-1200.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 29aa228a TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 2d98a495 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 2d98a495 New position:
+[0.000] [info] Pos(-1220.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 2d98a495 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 303f4eb8 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 303f4eb8 New position:
+[0.000] [info] Pos(-1240.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 303f4eb8 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 38fdf31a TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 38fdf31a New position:
+[0.000] [info] Pos(-1260.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 38fdf31a TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 437fe13d TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 437fe13d New position:
+[0.000] [info] Pos(62.75, 15.98, 0.00) Rot(0.92, 0.00, 0.00) roadId 0 laneId 5 s 62.75 offset 0.23 t 15.98
+[0.000] [info] Init 437fe13d TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 4584401b TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 4584401b New position:
+[0.000] [info] Pos(-1300.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 4584401b TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 46b5bbee TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 46b5bbee New position:
+[0.000] [info] Pos(-1320.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 46b5bbee TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 4d889771 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 4d889771 New position:
+[0.000] [info] Pos(-1340.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 4d889771 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 4e605b16 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 4e605b16 New position:
+[0.000] [info] Pos(-1360.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 4e605b16 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 507b9edf TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 507b9edf New position:
+[0.000] [info] Pos(-1380.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 507b9edf TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 51032ace TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 51032ace New position:
+[0.000] [info] Pos(72.27, 17.48, 0.00) Rot(3.95, 0.00, 0.00) roadId 0 laneId 5 s 72.27 offset 1.73 t 17.48
+[0.000] [info] Init 51032ace TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 553e5569 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 553e5569 New position:
+[0.000] [info] Pos(-1420.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 553e5569 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 5f11c174 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 5f11c174 New position:
+[0.000] [info] Pos(-1440.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 5f11c174 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 639197f3 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 639197f3 New position:
+[0.000] [info] Pos(-1460.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 639197f3 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 6cec6965 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 6cec6965 New position:
+[0.000] [info] Pos(-1480.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 6cec6965 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 6f69fb2e TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 6f69fb2e New position:
+[0.000] [info] Pos(-1500.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 6f69fb2e TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 70b3ed49 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 70b3ed49 New position:
+[0.000] [info] Pos(-1520.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 70b3ed49 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 75d67664 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 75d67664 New position:
+[0.000] [info] Pos(-1540.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 75d67664 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 7bb459d7 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 7bb459d7 New position:
+[0.000] [info] Pos(-1560.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 7bb459d7 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 7c026894 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 7c026894 New position:
+[0.000] [info] Pos(-1580.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 7c026894 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 899ad29a TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 899ad29a New position:
+[0.000] [info] Pos(16.23, 0.50, 0.00) Rot(5.70, 0.00, 0.00) roadId 0 laneId 1 s 16.23 offset -1.25 t 0.50
+[0.000] [info] Init 899ad29a TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 8ec0a6ae TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 8ec0a6ae New position:
+[0.000] [info] Pos(34.08, -13.07, 0.00) Rot(3.08, 0.00, 0.00) roadId 0 laneId -4 s 34.08 offset -0.82 t -13.07
+[0.000] [info] Init 8ec0a6ae TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 9091a580 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 9091a580 New position:
+[0.000] [info] Pos(16.77, -14.92, 0.00) Rot(1.57, 0.00, 0.00) roadId 0 laneId -5 s 16.77 offset 0.83 t -14.92
+[0.000] [info] Init 9091a580 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 93b97027 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 93b97027 New position:
+[0.000] [info] Pos(59.78, 4.60, 0.00) Rot(3.96, 0.00, 0.00) roadId 0 laneId 2 s 59.78 offset -0.65 t 4.60
+[0.000] [info] Init 93b97027 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 9d593027 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 9d593027 New position:
+[0.000] [info] Pos(-1680.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 9d593027 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init 9fa1ed5c TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] 9fa1ed5c New position:
+[0.000] [info] Pos(-1700.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init 9fa1ed5c TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init a91020ac TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] a91020ac New position:
+[0.000] [info] Pos(20.08, -2.50, 0.00) Rot(5.68, 0.00, 0.00) roadId 0 laneId -1 s 20.08 offset -0.75 t -2.50
+[0.000] [info] Init a91020ac TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init ab78cec1 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ab78cec1 New position:
+[0.000] [info] Pos(-1740.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init ab78cec1 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init b3551ff1 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] b3551ff1 New position:
+[0.000] [info] Pos(78.30, 14.27, 0.00) Rot(3.96, 0.00, 0.00) roadId 0 laneId 5 s 78.30 offset -1.48 t 14.27
+[0.000] [info] Init b3551ff1 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init b51a3d3c TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] b51a3d3c New position:
+[0.000] [info] Pos(-1780.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init b51a3d3c TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init b7dfd81d TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] b7dfd81d New position:
+[0.000] [info] Pos(-1800.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init b7dfd81d TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init b8ee9c66 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] b8ee9c66 New position:
+[0.000] [info] Pos(-1820.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init b8ee9c66 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init ba1b0f1e TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ba1b0f1e New position:
+[0.000] [info] Pos(-1840.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init ba1b0f1e TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init c3cd792e TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] c3cd792e New position:
+[0.000] [info] Pos(-1860.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init c3cd792e TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init c53868c7 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] c53868c7 New position:
+[0.000] [info] Pos(-1880.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init c53868c7 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init c67476b6 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] c67476b6 New position:
+[0.000] [info] Pos(-1900.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init c67476b6 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init c69ecef7 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] c69ecef7 New position:
+[0.000] [info] Pos(-1920.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init c69ecef7 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init c971dcee TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] c971dcee New position:
+[0.000] [info] Pos(-1940.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init c971dcee TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init cc75c650 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] cc75c650 New position:
+[0.000] [info] Pos(-1960.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init cc75c650 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init cecaf6c9 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] cecaf6c9 New position:
+[0.000] [info] Pos(-1980.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init cecaf6c9 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init d3c398e8 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] d3c398e8 New position:
+[0.000] [info] Pos(-2000.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init d3c398e8 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init ed634e83 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ed634e83 New position:
+[0.000] [info] Pos(44.60, 5.51, 0.00) Rot(0.81, 0.00, 0.00) roadId 0 laneId 2 s 44.60 offset 0.27 t 5.52
+[0.000] [info] Init ed634e83 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init f8cdbed0 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] f8cdbed0 New position:
+[0.000] [info] Pos(24.99, -9.73, 0.00) Rot(2.71, 0.00, 0.00) roadId 0 laneId -3 s 24.99 offset -0.98 t -9.73
+[0.000] [info] Init f8cdbed0 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init f8feea7f TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] f8feea7f New position:
+[0.000] [info] Pos(-2060.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -16 s 0.00 offset -945.75 t -1000.00
+[0.000] [info] Init f8feea7f TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] storyBoard initState -> startTransition -> runningState
+[0.000] [info] replay initState -> startTransition -> runningState
+[0.000] [info] replay_act initState -> initToStandbyTransition -> standbyState
+[0.000] [info] act_start: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] act_start: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] replay_act standbyState -> startTransition -> runningState
+[0.000] [info] mg_ego initState -> startTransition -> runningState
+[0.000] [info] man_ego initState -> startTransition -> runningState
+[0.000] [info] follow_ego initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_001e8066 initState -> startTransition -> runningState
+[0.000] [info] man_001e8066 initState -> startTransition -> runningState
+[0.000] [info] follow_001e8066 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_00d5f1e6 initState -> startTransition -> runningState
+[0.000] [info] man_00d5f1e6 initState -> startTransition -> runningState
+[0.000] [info] follow_00d5f1e6 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_041b9e3a initState -> startTransition -> runningState
+[0.000] [info] man_041b9e3a initState -> startTransition -> runningState
+[0.000] [info] follow_041b9e3a initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_0915c23a initState -> startTransition -> runningState
+[0.000] [info] man_0915c23a initState -> startTransition -> runningState
+[0.000] [info] follow_0915c23a initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_0fb3d6d2 initState -> startTransition -> runningState
+[0.000] [info] man_0fb3d6d2 initState -> startTransition -> runningState
+[0.000] [info] follow_0fb3d6d2 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_124d05dc initState -> startTransition -> runningState
+[0.000] [info] man_124d05dc initState -> startTransition -> runningState
+[0.000] [info] follow_124d05dc initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_1ab61111 initState -> startTransition -> runningState
+[0.000] [info] man_1ab61111 initState -> startTransition -> runningState
+[0.000] [info] follow_1ab61111 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_22d4f74b initState -> startTransition -> runningState
+[0.000] [info] man_22d4f74b initState -> startTransition -> runningState
+[0.000] [info] follow_22d4f74b initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_26a45222 initState -> startTransition -> runningState
+[0.000] [info] man_26a45222 initState -> startTransition -> runningState
+[0.000] [info] follow_26a45222 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_29aa228a initState -> startTransition -> runningState
+[0.000] [info] man_29aa228a initState -> startTransition -> runningState
+[0.000] [info] follow_29aa228a initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_2d98a495 initState -> startTransition -> runningState
+[0.000] [info] man_2d98a495 initState -> startTransition -> runningState
+[0.000] [info] follow_2d98a495 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_303f4eb8 initState -> startTransition -> runningState
+[0.000] [info] man_303f4eb8 initState -> startTransition -> runningState
+[0.000] [info] follow_303f4eb8 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_38fdf31a initState -> startTransition -> runningState
+[0.000] [info] man_38fdf31a initState -> startTransition -> runningState
+[0.000] [info] follow_38fdf31a initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_437fe13d initState -> startTransition -> runningState
+[0.000] [info] man_437fe13d initState -> startTransition -> runningState
+[0.000] [info] follow_437fe13d initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_4584401b initState -> startTransition -> runningState
+[0.000] [info] man_4584401b initState -> startTransition -> runningState
+[0.000] [info] follow_4584401b initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_46b5bbee initState -> startTransition -> runningState
+[0.000] [info] man_46b5bbee initState -> startTransition -> runningState
+[0.000] [info] follow_46b5bbee initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_4d889771 initState -> startTransition -> runningState
+[0.000] [info] man_4d889771 initState -> startTransition -> runningState
+[0.000] [info] follow_4d889771 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_4e605b16 initState -> startTransition -> runningState
+[0.000] [info] man_4e605b16 initState -> startTransition -> runningState
+[0.000] [info] follow_4e605b16 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_507b9edf initState -> startTransition -> runningState
+[0.000] [info] man_507b9edf initState -> startTransition -> runningState
+[0.000] [info] follow_507b9edf initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_51032ace initState -> startTransition -> runningState
+[0.000] [info] man_51032ace initState -> startTransition -> runningState
+[0.000] [info] follow_51032ace initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_553e5569 initState -> startTransition -> runningState
+[0.000] [info] man_553e5569 initState -> startTransition -> runningState
+[0.000] [info] follow_553e5569 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_5f11c174 initState -> startTransition -> runningState
+[0.000] [info] man_5f11c174 initState -> startTransition -> runningState
+[0.000] [info] follow_5f11c174 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_639197f3 initState -> startTransition -> runningState
+[0.000] [info] man_639197f3 initState -> startTransition -> runningState
+[0.000] [info] follow_639197f3 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_6cec6965 initState -> startTransition -> runningState
+[0.000] [info] man_6cec6965 initState -> startTransition -> runningState
+[0.000] [info] follow_6cec6965 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_6f69fb2e initState -> startTransition -> runningState
+[0.000] [info] man_6f69fb2e initState -> startTransition -> runningState
+[0.000] [info] follow_6f69fb2e initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_70b3ed49 initState -> startTransition -> runningState
+[0.000] [info] man_70b3ed49 initState -> startTransition -> runningState
+[0.000] [info] follow_70b3ed49 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_75d67664 initState -> startTransition -> runningState
+[0.000] [info] man_75d67664 initState -> startTransition -> runningState
+[0.000] [info] follow_75d67664 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_7bb459d7 initState -> startTransition -> runningState
+[0.000] [info] man_7bb459d7 initState -> startTransition -> runningState
+[0.000] [info] follow_7bb459d7 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_7c026894 initState -> startTransition -> runningState
+[0.000] [info] man_7c026894 initState -> startTransition -> runningState
+[0.000] [info] follow_7c026894 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_899ad29a initState -> startTransition -> runningState
+[0.000] [info] man_899ad29a initState -> startTransition -> runningState
+[0.000] [info] follow_899ad29a initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_8ec0a6ae initState -> startTransition -> runningState
+[0.000] [info] man_8ec0a6ae initState -> startTransition -> runningState
+[0.000] [info] follow_8ec0a6ae initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_9091a580 initState -> startTransition -> runningState
+[0.000] [info] man_9091a580 initState -> startTransition -> runningState
+[0.000] [info] follow_9091a580 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_93b97027 initState -> startTransition -> runningState
+[0.000] [info] man_93b97027 initState -> startTransition -> runningState
+[0.000] [info] follow_93b97027 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_9d593027 initState -> startTransition -> runningState
+[0.000] [info] man_9d593027 initState -> startTransition -> runningState
+[0.000] [info] follow_9d593027 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_9fa1ed5c initState -> startTransition -> runningState
+[0.000] [info] man_9fa1ed5c initState -> startTransition -> runningState
+[0.000] [info] follow_9fa1ed5c initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_a91020ac initState -> startTransition -> runningState
+[0.000] [info] man_a91020ac initState -> startTransition -> runningState
+[0.000] [info] follow_a91020ac initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_ab78cec1 initState -> startTransition -> runningState
+[0.000] [info] man_ab78cec1 initState -> startTransition -> runningState
+[0.000] [info] follow_ab78cec1 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_b3551ff1 initState -> startTransition -> runningState
+[0.000] [info] man_b3551ff1 initState -> startTransition -> runningState
+[0.000] [info] follow_b3551ff1 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_b51a3d3c initState -> startTransition -> runningState
+[0.000] [info] man_b51a3d3c initState -> startTransition -> runningState
+[0.000] [info] follow_b51a3d3c initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_b7dfd81d initState -> startTransition -> runningState
+[0.000] [info] man_b7dfd81d initState -> startTransition -> runningState
+[0.000] [info] follow_b7dfd81d initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_b8ee9c66 initState -> startTransition -> runningState
+[0.000] [info] man_b8ee9c66 initState -> startTransition -> runningState
+[0.000] [info] follow_b8ee9c66 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_ba1b0f1e initState -> startTransition -> runningState
+[0.000] [info] man_ba1b0f1e initState -> startTransition -> runningState
+[0.000] [info] follow_ba1b0f1e initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_c3cd792e initState -> startTransition -> runningState
+[0.000] [info] man_c3cd792e initState -> startTransition -> runningState
+[0.000] [info] follow_c3cd792e initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_c53868c7 initState -> startTransition -> runningState
+[0.000] [info] man_c53868c7 initState -> startTransition -> runningState
+[0.000] [info] follow_c53868c7 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_c67476b6 initState -> startTransition -> runningState
+[0.000] [info] man_c67476b6 initState -> startTransition -> runningState
+[0.000] [info] follow_c67476b6 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_c69ecef7 initState -> startTransition -> runningState
+[0.000] [info] man_c69ecef7 initState -> startTransition -> runningState
+[0.000] [info] follow_c69ecef7 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_c971dcee initState -> startTransition -> runningState
+[0.000] [info] man_c971dcee initState -> startTransition -> runningState
+[0.000] [info] follow_c971dcee initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_cc75c650 initState -> startTransition -> runningState
+[0.000] [info] man_cc75c650 initState -> startTransition -> runningState
+[0.000] [info] follow_cc75c650 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_cecaf6c9 initState -> startTransition -> runningState
+[0.000] [info] man_cecaf6c9 initState -> startTransition -> runningState
+[0.000] [info] follow_cecaf6c9 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_d3c398e8 initState -> startTransition -> runningState
+[0.000] [info] man_d3c398e8 initState -> startTransition -> runningState
+[0.000] [info] follow_d3c398e8 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_ed634e83 initState -> startTransition -> runningState
+[0.000] [info] man_ed634e83 initState -> startTransition -> runningState
+[0.000] [info] follow_ed634e83 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_f8cdbed0 initState -> startTransition -> runningState
+[0.000] [info] man_f8cdbed0 initState -> startTransition -> runningState
+[0.000] [info] follow_f8cdbed0 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_f8feea7f initState -> startTransition -> runningState
+[0.000] [info] man_f8feea7f initState -> startTransition -> runningState
+[0.000] [info] follow_f8feea7f initState -> initToStandbyTransition -> standbyState
+[0.000] [info] start_ego: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_ego: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_ego standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_ego initState -> startTransition -> runningState
+[0.000] [info] start_0fb3d6d2: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_0fb3d6d2: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_0fb3d6d2 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_0fb3d6d2 initState -> startTransition -> runningState
+[0.000] [info] start_437fe13d: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_437fe13d: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_437fe13d standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_437fe13d initState -> startTransition -> runningState
+[0.000] [info] start_51032ace: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_51032ace: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_51032ace standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_51032ace initState -> startTransition -> runningState
+[0.000] [info] start_899ad29a: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_899ad29a: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_899ad29a standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_899ad29a initState -> startTransition -> runningState
+[0.000] [info] start_8ec0a6ae: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_8ec0a6ae: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_8ec0a6ae standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_8ec0a6ae initState -> startTransition -> runningState
+[0.000] [info] start_9091a580: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_9091a580: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_9091a580 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_9091a580 initState -> startTransition -> runningState
+[0.000] [info] start_93b97027: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_93b97027: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_93b97027 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_93b97027 initState -> startTransition -> runningState
+[0.000] [info] start_a91020ac: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_a91020ac: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_a91020ac standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_a91020ac initState -> startTransition -> runningState
+[0.000] [info] start_b3551ff1: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_b3551ff1: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_b3551ff1 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_b3551ff1 initState -> startTransition -> runningState
+[0.000] [info] start_ed634e83: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_ed634e83: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_ed634e83 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_ed634e83 initState -> startTransition -> runningState
+[0.000] [info] start_f8cdbed0: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_f8cdbed0: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_f8cdbed0 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_f8cdbed0 initState -> startTransition -> runningState
+[0.500] [info] start_553e5569: true, delay: 0.00, 0.5000 >= 0.4990, edge: none
+[0.500] [info] Trigger /------------------------------------------------
+[0.500] [info] Group 0:
+[0.500] [info] start_553e5569: true
+[0.500] [info] Trigger  ------------------------------------------------/
+[0.500] [info] follow_553e5569 standbyState -> startTransition -> runningState
+[0.500] [info] act_follow_553e5569 initState -> startTransition -> runningState
+[0.500] [info] start_b7dfd81d: true, delay: 0.00, 0.5000 >= 0.4990, edge: none
+[0.500] [info] Trigger /------------------------------------------------
+[0.500] [info] Group 0:
+[0.500] [info] start_b7dfd81d: true
+[0.500] [info] Trigger  ------------------------------------------------/
+[0.500] [info] follow_b7dfd81d standbyState -> startTransition -> runningState
+[0.500] [info] act_follow_b7dfd81d initState -> startTransition -> runningState
+[0.500] [info] start_ba1b0f1e: true, delay: 0.00, 0.5000 >= 0.4990, edge: none
+[0.500] [info] Trigger /------------------------------------------------
+[0.500] [info] Group 0:
+[0.500] [info] start_ba1b0f1e: true
+[0.500] [info] Trigger  ------------------------------------------------/
+[0.500] [info] follow_ba1b0f1e standbyState -> startTransition -> runningState
+[0.500] [info] act_follow_ba1b0f1e initState -> startTransition -> runningState
+[1.000] [info] start_7bb459d7: true, delay: 0.00, 1.0000 >= 1.0000, edge: none
+[1.000] [info] Trigger /------------------------------------------------
+[1.000] [info] Group 0:
+[1.000] [info] start_7bb459d7: true
+[1.000] [info] Trigger  ------------------------------------------------/
+[1.000] [info] follow_7bb459d7 standbyState -> startTransition -> runningState
+[1.000] [info] act_follow_7bb459d7 initState -> startTransition -> runningState
+[1.000] [info] start_c69ecef7: true, delay: 0.00, 1.0000 >= 1.0000, edge: none
+[1.000] [info] Trigger /------------------------------------------------
+[1.000] [info] Group 0:
+[1.000] [info] start_c69ecef7: true
+[1.000] [info] Trigger  ------------------------------------------------/
+[1.000] [info] follow_c69ecef7 standbyState -> startTransition -> runningState
+[1.000] [info] act_follow_c69ecef7 initState -> startTransition -> runningState
+[1.500] [info] start_124d05dc: true, delay: 0.00, 1.5000 >= 1.5000, edge: none
+[1.500] [info] Trigger /------------------------------------------------
+[1.500] [info] Group 0:
+[1.500] [info] start_124d05dc: true
+[1.500] [info] Trigger  ------------------------------------------------/
+[1.500] [info] follow_124d05dc standbyState -> startTransition -> runningState
+[1.500] [info] act_follow_124d05dc initState -> startTransition -> runningState
+[2.050] [info] start_38fdf31a: true, delay: 0.00, 2.0500 >= 2.0010, edge: none
+[2.050] [info] Trigger /------------------------------------------------
+[2.050] [info] Group 0:
+[2.050] [info] start_38fdf31a: true
+[2.050] [info] Trigger  ------------------------------------------------/
+[2.050] [info] follow_38fdf31a standbyState -> startTransition -> runningState
+[2.050] [info] act_follow_38fdf31a initState -> startTransition -> runningState
+[2.050] [info] start_b51a3d3c: true, delay: 0.00, 2.0500 >= 2.0010, edge: none
+[2.050] [info] Trigger /------------------------------------------------
+[2.050] [info] Group 0:
+[2.050] [info] start_b51a3d3c: true
+[2.050] [info] Trigger  ------------------------------------------------/
+[2.050] [info] follow_b51a3d3c standbyState -> startTransition -> runningState
+[2.050] [info] act_follow_b51a3d3c initState -> startTransition -> runningState
+[2.500] [info] act_follow_8ec0a6ae runningState -> endTransition -> completeState
+[2.500] [info] follow_8ec0a6ae complete after 1 execution
+[2.500] [info] follow_8ec0a6ae runningState -> endTransition -> completeState
+[2.500] [info] man_8ec0a6ae runningState -> endTransition -> completeState
+[2.500] [info] mg_8ec0a6ae complete after 1 execution
+[2.500] [info] mg_8ec0a6ae runningState -> endTransition -> completeState
+[2.500] [info] act_follow_f8cdbed0 runningState -> endTransition -> completeState
+[2.500] [info] follow_f8cdbed0 complete after 1 execution
+[2.500] [info] follow_f8cdbed0 runningState -> endTransition -> completeState
+[2.500] [info] man_f8cdbed0 runningState -> endTransition -> completeState
+[2.500] [info] mg_f8cdbed0 complete after 1 execution
+[2.500] [info] mg_f8cdbed0 runningState -> endTransition -> completeState
+[2.550] [info] start_2d98a495: true, delay: 0.00, 2.5500 >= 2.5020, edge: none
+[2.550] [info] Trigger /------------------------------------------------
+[2.550] [info] Group 0:
+[2.550] [info] start_2d98a495: true
+[2.550] [info] Trigger  ------------------------------------------------/
+[2.550] [info] follow_2d98a495 standbyState -> startTransition -> runningState
+[2.550] [info] act_follow_2d98a495 initState -> startTransition -> runningState
+[3.000] [info] act_follow_899ad29a runningState -> endTransition -> completeState
+[3.000] [info] follow_899ad29a complete after 1 execution
+[3.000] [info] follow_899ad29a runningState -> endTransition -> completeState
+[3.000] [info] man_899ad29a runningState -> endTransition -> completeState
+[3.000] [info] mg_899ad29a complete after 1 execution
+[3.000] [info] mg_899ad29a runningState -> endTransition -> completeState
+[3.000] [info] start_0915c23a: true, delay: 0.00, 3.0000 >= 3.0000, edge: none
+[3.000] [info] Trigger /------------------------------------------------
+[3.000] [info] Group 0:
+[3.000] [info] start_0915c23a: true
+[3.000] [info] Trigger  ------------------------------------------------/
+[3.000] [info] follow_0915c23a standbyState -> startTransition -> runningState
+[3.000] [info] act_follow_0915c23a initState -> startTransition -> runningState
+[3.000] [info] start_c3cd792e: true, delay: 0.00, 3.0000 >= 3.0000, edge: none
+[3.000] [info] Trigger /------------------------------------------------
+[3.000] [info] Group 0:
+[3.000] [info] start_c3cd792e: true
+[3.000] [info] Trigger  ------------------------------------------------/
+[3.000] [info] follow_c3cd792e standbyState -> startTransition -> runningState
+[3.000] [info] act_follow_c3cd792e initState -> startTransition -> runningState
+[3.500] [info] act_follow_0fb3d6d2 runningState -> endTransition -> completeState
+[3.500] [info] follow_0fb3d6d2 complete after 1 execution
+[3.500] [info] follow_0fb3d6d2 runningState -> endTransition -> completeState
+[3.500] [info] man_0fb3d6d2 runningState -> endTransition -> completeState
+[3.500] [info] mg_0fb3d6d2 complete after 1 execution
+[3.500] [info] mg_0fb3d6d2 runningState -> endTransition -> completeState
+[3.500] [info] start_1ab61111: true, delay: 0.00, 3.5000 >= 3.5000, edge: none
+[3.500] [info] Trigger /------------------------------------------------
+[3.500] [info] Group 0:
+[3.500] [info] start_1ab61111: true
+[3.500] [info] Trigger  ------------------------------------------------/
+[3.500] [info] follow_1ab61111 standbyState -> startTransition -> runningState
+[3.500] [info] act_follow_1ab61111 initState -> startTransition -> runningState
+[3.500] [info] start_cecaf6c9: true, delay: 0.00, 3.5000 >= 3.5000, edge: none
+[3.500] [info] Trigger /------------------------------------------------
+[3.500] [info] Group 0:
+[3.500] [info] start_cecaf6c9: true
+[3.500] [info] Trigger  ------------------------------------------------/
+[3.500] [info] follow_cecaf6c9 standbyState -> startTransition -> runningState
+[3.500] [info] act_follow_cecaf6c9 initState -> startTransition -> runningState
+[4.000] [info] start_6cec6965: true, delay: 0.00, 4.0000 >= 4.0000, edge: none
+[4.000] [info] Trigger /------------------------------------------------
+[4.000] [info] Group 0:
+[4.000] [info] start_6cec6965: true
+[4.000] [info] Trigger  ------------------------------------------------/
+[4.000] [info] follow_6cec6965 standbyState -> startTransition -> runningState
+[4.000] [info] act_follow_6cec6965 initState -> startTransition -> runningState
+[4.400] [info] act_follow_b3551ff1 runningState -> endTransition -> completeState
+[4.400] [info] follow_b3551ff1 complete after 1 execution
+[4.400] [info] follow_b3551ff1 runningState -> endTransition -> completeState
+[4.400] [info] man_b3551ff1 runningState -> endTransition -> completeState
+[4.400] [info] mg_b3551ff1 complete after 1 execution
+[4.400] [info] mg_b3551ff1 runningState -> endTransition -> completeState
+[5.000] [info] start_4584401b: true, delay: 0.00, 5.0000 >= 4.9990, edge: none
+[5.000] [info] Trigger /------------------------------------------------
+[5.000] [info] Group 0:
+[5.000] [info] start_4584401b: true
+[5.000] [info] Trigger  ------------------------------------------------/
+[5.000] [info] follow_4584401b standbyState -> startTransition -> runningState
+[5.000] [info] act_follow_4584401b initState -> startTransition -> runningState
+[5.350] [info] Collision between 0fb3d6d2 and 8ec0a6ae
+[5.450] [info] act_follow_b51a3d3c runningState -> endTransition -> completeState
+[5.450] [info] follow_b51a3d3c complete after 1 execution
+[5.450] [info] follow_b51a3d3c runningState -> endTransition -> completeState
+[5.450] [info] man_b51a3d3c runningState -> endTransition -> completeState
+[5.450] [info] mg_b51a3d3c complete after 1 execution
+[5.450] [info] mg_b51a3d3c runningState -> endTransition -> completeState
+[5.500] [info] act_follow_9091a580 runningState -> endTransition -> completeState
+[5.500] [info] follow_9091a580 complete after 1 execution
+[5.500] [info] follow_9091a580 runningState -> endTransition -> completeState
+[5.500] [info] man_9091a580 runningState -> endTransition -> completeState
+[5.500] [info] mg_9091a580 complete after 1 execution
+[5.500] [info] mg_9091a580 runningState -> endTransition -> completeState
+[5.500] [info] start_4d889771: true, delay: 0.00, 5.5000 >= 5.4990, edge: none
+[5.500] [info] Trigger /------------------------------------------------
+[5.500] [info] Group 0:
+[5.500] [info] start_4d889771: true
+[5.500] [info] Trigger  ------------------------------------------------/
+[5.500] [info] follow_4d889771 standbyState -> startTransition -> runningState
+[5.500] [info] act_follow_4d889771 initState -> startTransition -> runningState
+[6.000] [info] act_follow_93b97027 runningState -> endTransition -> completeState
+[6.000] [info] follow_93b97027 complete after 1 execution
+[6.000] [info] follow_93b97027 runningState -> endTransition -> completeState
+[6.000] [info] man_93b97027 runningState -> endTransition -> completeState
+[6.000] [info] mg_93b97027 complete after 1 execution
+[6.000] [info] mg_93b97027 runningState -> endTransition -> completeState
+[6.000] [info] act_follow_a91020ac runningState -> endTransition -> completeState
+[6.000] [info] follow_a91020ac complete after 1 execution
+[6.000] [info] follow_a91020ac runningState -> endTransition -> completeState
+[6.000] [info] man_a91020ac runningState -> endTransition -> completeState
+[6.000] [info] mg_a91020ac complete after 1 execution
+[6.000] [info] mg_a91020ac runningState -> endTransition -> completeState
+[6.000] [info] Collision between 9091a580 and 93b97027
+[6.000] [info] start_c53868c7: true, delay: 0.00, 6.0000 >= 5.9990, edge: none
+[6.000] [info] Trigger /------------------------------------------------
+[6.000] [info] Group 0:
+[6.000] [info] start_c53868c7: true
+[6.000] [info] Trigger  ------------------------------------------------/
+[6.000] [info] follow_c53868c7 standbyState -> startTransition -> runningState
+[6.000] [info] act_follow_c53868c7 initState -> startTransition -> runningState
+[6.500] [info] act_follow_51032ace runningState -> endTransition -> completeState
+[6.500] [info] follow_51032ace complete after 1 execution
+[6.500] [info] follow_51032ace runningState -> endTransition -> completeState
+[6.500] [info] man_51032ace runningState -> endTransition -> completeState
+[6.500] [info] mg_51032ace complete after 1 execution
+[6.500] [info] mg_51032ace runningState -> endTransition -> completeState
+[6.500] [info] start_00d5f1e6: true, delay: 0.00, 6.5000 >= 6.4990, edge: none
+[6.500] [info] Trigger /------------------------------------------------
+[6.500] [info] Group 0:
+[6.500] [info] start_00d5f1e6: true
+[6.500] [info] Trigger  ------------------------------------------------/
+[6.500] [info] follow_00d5f1e6 standbyState -> startTransition -> runningState
+[6.500] [info] act_follow_00d5f1e6 initState -> startTransition -> runningState
+[6.900] [info] Collision between 9091a580 and 93b97027 dissolved
+[7.000] [info] act_follow_553e5569 runningState -> endTransition -> completeState
+[7.000] [info] follow_553e5569 complete after 1 execution
+[7.000] [info] follow_553e5569 runningState -> endTransition -> completeState
+[7.000] [info] man_553e5569 runningState -> endTransition -> completeState
+[7.000] [info] mg_553e5569 complete after 1 execution
+[7.000] [info] mg_553e5569 runningState -> endTransition -> completeState
+[7.000] [info] Collision between 9091a580 and b51a3d3c
+[7.050] [info] Collision between a91020ac and b51a3d3c
+[7.100] [info] Collision between a91020ac and b51a3d3c dissolved
+[7.150] [info] Collision between 9091a580 and b51a3d3c dissolved
+[7.250] [info] Collision between 93b97027 and b51a3d3c
+[7.450] [info] act_follow_6cec6965 runningState -> endTransition -> completeState
+[7.450] [info] follow_6cec6965 complete after 1 execution
+[7.450] [info] follow_6cec6965 runningState -> endTransition -> completeState
+[7.450] [info] man_6cec6965 runningState -> endTransition -> completeState
+[7.450] [info] mg_6cec6965 complete after 1 execution
+[7.450] [info] mg_6cec6965 runningState -> endTransition -> completeState
+[7.500] [info] start_c971dcee: true, delay: 0.00, 7.5000 >= 7.4990, edge: none
+[7.500] [info] Trigger /------------------------------------------------
+[7.500] [info] Group 0:
+[7.500] [info] start_c971dcee: true
+[7.500] [info] Trigger  ------------------------------------------------/
+[7.500] [info] follow_c971dcee standbyState -> startTransition -> runningState
+[7.500] [info] act_follow_c971dcee initState -> startTransition -> runningState
+[7.550] [info] Collision between 93b97027 and b51a3d3c dissolved
+[7.750] [info] Collision between 6cec6965 and cecaf6c9
+[7.950] [info] act_follow_cecaf6c9 runningState -> endTransition -> completeState
+[7.950] [info] follow_cecaf6c9 complete after 1 execution
+[7.950] [info] follow_cecaf6c9 runningState -> endTransition -> completeState
+[7.950] [info] man_cecaf6c9 runningState -> endTransition -> completeState
+[7.950] [info] mg_cecaf6c9 complete after 1 execution
+[7.950] [info] mg_cecaf6c9 runningState -> endTransition -> completeState
+[7.950] [info] Collision between 0fb3d6d2 and b51a3d3c
+[8.000] [info] Collision between 8ec0a6ae and b51a3d3c
+[8.000] [info] start_26a45222: true, delay: 0.00, 8.0000 >= 7.9990, edge: none
+[8.000] [info] Trigger /------------------------------------------------
+[8.000] [info] Group 0:
+[8.000] [info] start_26a45222: true
+[8.000] [info] Trigger  ------------------------------------------------/
+[8.000] [info] follow_26a45222 standbyState -> startTransition -> runningState
+[8.000] [info] act_follow_26a45222 initState -> startTransition -> runningState
+[8.000] [info] start_70b3ed49: true, delay: 0.00, 8.0000 >= 7.9990, edge: none
+[8.000] [info] Trigger /------------------------------------------------
+[8.000] [info] Group 0:
+[8.000] [info] start_70b3ed49: true
+[8.000] [info] Trigger  ------------------------------------------------/
+[8.000] [info] follow_70b3ed49 standbyState -> startTransition -> runningState
+[8.000] [info] act_follow_70b3ed49 initState -> startTransition -> runningState
+[8.300] [info] Collision between 38fdf31a and 6cec6965
+[8.300] [info] Collision between 6cec6965 and cecaf6c9 dissolved
+[8.450] [info] act_follow_c69ecef7 runningState -> endTransition -> completeState
+[8.450] [info] follow_c69ecef7 complete after 1 execution
+[8.450] [info] follow_c69ecef7 runningState -> endTransition -> completeState
+[8.450] [info] man_c69ecef7 runningState -> endTransition -> completeState
+[8.450] [info] mg_c69ecef7 complete after 1 execution
+[8.450] [info] mg_c69ecef7 runningState -> endTransition -> completeState
+[8.500] [info] start_507b9edf: true, delay: 0.00, 8.5000 >= 8.4990, edge: none
+[8.500] [info] Trigger /------------------------------------------------
+[8.500] [info] Group 0:
+[8.500] [info] start_507b9edf: true
+[8.500] [info] Trigger  ------------------------------------------------/
+[8.500] [info] follow_507b9edf standbyState -> startTransition -> runningState
+[8.500] [info] act_follow_507b9edf initState -> startTransition -> runningState
+[8.650] [info] Collision between 38fdf31a and 6cec6965 dissolved
+[8.900] [info] act_follow_4584401b runningState -> endTransition -> completeState
+[8.900] [info] follow_4584401b complete after 1 execution
+[8.900] [info] follow_4584401b runningState -> endTransition -> completeState
+[8.900] [info] man_4584401b runningState -> endTransition -> completeState
+[8.900] [info] mg_4584401b complete after 1 execution
+[8.900] [info] mg_4584401b runningState -> endTransition -> completeState
+[8.900] [info] act_follow_ba1b0f1e runningState -> endTransition -> completeState
+[8.900] [info] follow_ba1b0f1e complete after 1 execution
+[8.900] [info] follow_ba1b0f1e runningState -> endTransition -> completeState
+[8.900] [info] man_ba1b0f1e runningState -> endTransition -> completeState
+[8.900] [info] mg_ba1b0f1e complete after 1 execution
+[8.900] [info] mg_ba1b0f1e runningState -> endTransition -> completeState
+[8.900] [info] act_follow_c971dcee runningState -> endTransition -> completeState
+[8.900] [info] follow_c971dcee complete after 1 execution
+[8.900] [info] follow_c971dcee runningState -> endTransition -> completeState
+[8.900] [info] man_c971dcee runningState -> endTransition -> completeState
+[8.900] [info] mg_c971dcee complete after 1 execution
+[8.900] [info] mg_c971dcee runningState -> endTransition -> completeState
+[8.950] [info] act_follow_2d98a495 runningState -> endTransition -> completeState
+[8.950] [info] follow_2d98a495 complete after 1 execution
+[8.950] [info] follow_2d98a495 runningState -> endTransition -> completeState
+[8.950] [info] man_2d98a495 runningState -> endTransition -> completeState
+[8.950] [info] mg_2d98a495 complete after 1 execution
+[8.950] [info] mg_2d98a495 runningState -> endTransition -> completeState
+[9.050] [info] Collision between 51032ace and 9091a580
+[9.100] [info] Collision between 1ab61111 and 2d98a495
+[9.100] [info] Collision between 93b97027 and b51a3d3c
+[9.500] [info] start_75d67664: true, delay: 0.00, 9.5000 >= 9.4990, edge: none
+[9.500] [info] Trigger /------------------------------------------------
+[9.500] [info] Group 0:
+[9.500] [info] start_75d67664: true
+[9.500] [info] Trigger  ------------------------------------------------/
+[9.500] [info] follow_75d67664 standbyState -> startTransition -> runningState
+[9.500] [info] act_follow_75d67664 initState -> startTransition -> runningState
+[9.500] [info] start_9fa1ed5c: true, delay: 0.00, 9.5000 >= 9.4990, edge: none
+[9.500] [info] Trigger /------------------------------------------------
+[9.500] [info] Group 0:
+[9.500] [info] start_9fa1ed5c: true
+[9.500] [info] Trigger  ------------------------------------------------/
+[9.500] [info] follow_9fa1ed5c standbyState -> startTransition -> runningState
+[9.500] [info] act_follow_9fa1ed5c initState -> startTransition -> runningState
+[9.500] [info] start_d3c398e8: true, delay: 0.00, 9.5000 >= 9.4990, edge: none
+[9.500] [info] Trigger /------------------------------------------------
+[9.500] [info] Group 0:
+[9.500] [info] start_d3c398e8: true
+[9.500] [info] Trigger  ------------------------------------------------/
+[9.500] [info] follow_d3c398e8 standbyState -> startTransition -> runningState
+[9.500] [info] act_follow_d3c398e8 initState -> startTransition -> runningState
+[9.650] [info] Collision between 1ab61111 and 2d98a495 dissolved
+[9.900] [info] Collision between 124d05dc and 2d98a495
+[9.950] [info] Collision between 51032ace and 9091a580 dissolved
+[10.050] [info] Collision between 51032ace and b7dfd81d
+[10.400] [info] act_follow_b7dfd81d runningState -> endTransition -> completeState
+[10.400] [info] follow_b7dfd81d complete after 1 execution
+[10.400] [info] follow_b7dfd81d runningState -> endTransition -> completeState
+[10.400] [info] man_b7dfd81d runningState -> endTransition -> completeState
+[10.400] [info] mg_b7dfd81d complete after 1 execution
+[10.400] [info] mg_b7dfd81d runningState -> endTransition -> completeState
+[10.400] [info] Collision between 124d05dc and 2d98a495 dissolved
+[10.450] [info] act_follow_124d05dc runningState -> endTransition -> completeState
+[10.450] [info] follow_124d05dc complete after 1 execution
+[10.450] [info] follow_124d05dc runningState -> endTransition -> completeState
+[10.450] [info] man_124d05dc runningState -> endTransition -> completeState
+[10.450] [info] mg_124d05dc complete after 1 execution
+[10.450] [info] mg_124d05dc runningState -> endTransition -> completeState
+[10.450] [info] act_follow_1ab61111 runningState -> endTransition -> completeState
+[10.450] [info] follow_1ab61111 complete after 1 execution
+[10.450] [info] follow_1ab61111 runningState -> endTransition -> completeState
+[10.450] [info] man_1ab61111 runningState -> endTransition -> completeState
+[10.450] [info] mg_1ab61111 complete after 1 execution
+[10.450] [info] mg_1ab61111 runningState -> endTransition -> completeState
+[10.450] [info] start_041b9e3a: true, delay: 0.00, 10.4500 >= 10.4490, edge: none
+[10.450] [info] Trigger /------------------------------------------------
+[10.450] [info] Group 0:
+[10.450] [info] start_041b9e3a: true
+[10.450] [info] Trigger  ------------------------------------------------/
+[10.450] [info] follow_041b9e3a standbyState -> startTransition -> runningState
+[10.450] [info] act_follow_041b9e3a initState -> startTransition -> runningState
+[10.950] [info] act_follow_7bb459d7 runningState -> endTransition -> completeState
+[10.950] [info] follow_7bb459d7 complete after 1 execution
+[10.950] [info] follow_7bb459d7 runningState -> endTransition -> completeState
+[10.950] [info] man_7bb459d7 runningState -> endTransition -> completeState
+[10.950] [info] mg_7bb459d7 complete after 1 execution
+[10.950] [info] mg_7bb459d7 runningState -> endTransition -> completeState
+[10.950] [info] Collision between 51032ace and b7dfd81d dissolved
+[10.950] [info] start_001e8066: true, delay: 0.00, 10.9500 >= 10.9490, edge: none
+[10.950] [info] Trigger /------------------------------------------------
+[10.950] [info] Group 0:
+[10.950] [info] start_001e8066: true
+[10.950] [info] Trigger  ------------------------------------------------/
+[10.950] [info] follow_001e8066 standbyState -> startTransition -> runningState
+[10.950] [info] act_follow_001e8066 initState -> startTransition -> runningState
+[10.950] [info] start_c67476b6: true, delay: 0.00, 10.9500 >= 10.9490, edge: none
+[10.950] [info] Trigger /------------------------------------------------
+[10.950] [info] Group 0:
+[10.950] [info] start_c67476b6: true
+[10.950] [info] Trigger  ------------------------------------------------/
+[10.950] [info] follow_c67476b6 standbyState -> startTransition -> runningState
+[10.950] [info] act_follow_c67476b6 initState -> startTransition -> runningState
+[11.350] [info] Collision between 9091a580 and ba1b0f1e
+[11.450] [info] start_b8ee9c66: true, delay: 0.00, 11.4500 >= 11.4490, edge: none
+[11.450] [info] Trigger /------------------------------------------------
+[11.450] [info] Group 0:
+[11.450] [info] start_b8ee9c66: true
+[11.450] [info] Trigger  ------------------------------------------------/
+[11.450] [info] follow_b8ee9c66 standbyState -> startTransition -> runningState
+[11.450] [info] act_follow_b8ee9c66 initState -> startTransition -> runningState
+[11.850] [info] Collision between 2d98a495 and 9091a580
+[11.900] [info] act_follow_4d889771 runningState -> endTransition -> completeState
+[11.900] [info] follow_4d889771 complete after 1 execution
+[11.900] [info] follow_4d889771 runningState -> endTransition -> completeState
+[11.900] [info] man_4d889771 runningState -> endTransition -> completeState
+[11.900] [info] mg_4d889771 complete after 1 execution
+[11.900] [info] mg_4d889771 runningState -> endTransition -> completeState
+[11.900] [info] Collision between 2d98a495 and c69ecef7
+[11.950] [info] start_22d4f74b: true, delay: 0.00, 11.9500 >= 11.9490, edge: none
+[11.950] [info] Trigger /------------------------------------------------
+[11.950] [info] Group 0:
+[11.950] [info] start_22d4f74b: true
+[11.950] [info] Trigger  ------------------------------------------------/
+[11.950] [info] follow_22d4f74b standbyState -> startTransition -> runningState
+[11.950] [info] act_follow_22d4f74b initState -> startTransition -> runningState
+[12.100] [info] Collision between 2d98a495 and 9091a580 dissolved
+[12.300] [info] Collision between a91020ac and c69ecef7
+[12.400] [info] Collision between 1ab61111 and b7dfd81d
+[12.400] [info] Collision between 2d98a495 and c69ecef7 dissolved
+[12.450] [info] act_follow_38fdf31a runningState -> endTransition -> completeState
+[12.450] [info] follow_38fdf31a complete after 1 execution
+[12.450] [info] follow_38fdf31a runningState -> endTransition -> completeState
+[12.450] [info] man_38fdf31a runningState -> endTransition -> completeState
+[12.450] [info] mg_38fdf31a complete after 1 execution
+[12.450] [info] mg_38fdf31a runningState -> endTransition -> completeState
+[12.500] [info] Collision between 9091a580 and ba1b0f1e dissolved
+[12.850] [info] Collision between 1ab61111 and b7dfd81d dissolved
+[12.950] [info] act_follow_c3cd792e runningState -> endTransition -> completeState
+[12.950] [info] follow_c3cd792e complete after 1 execution
+[12.950] [info] follow_c3cd792e runningState -> endTransition -> completeState
+[12.950] [info] man_c3cd792e runningState -> endTransition -> completeState
+[12.950] [info] mg_c3cd792e complete after 1 execution
+[12.950] [info] mg_c3cd792e runningState -> endTransition -> completeState
+[13.150] [info] Collision between b7dfd81d and ba1b0f1e
+[13.350] [info] Collision between 6cec6965 and cecaf6c9
+[13.400] [info] Collision between a91020ac and c69ecef7 dissolved
+[13.400] [info] Collision between b7dfd81d and ba1b0f1e dissolved
+[13.450] [info] act_follow_041b9e3a runningState -> endTransition -> completeState
+[13.450] [info] follow_041b9e3a complete after 1 execution
+[13.450] [info] follow_041b9e3a runningState -> endTransition -> completeState
+[13.450] [info] man_041b9e3a runningState -> endTransition -> completeState
+[13.450] [info] mg_041b9e3a complete after 1 execution
+[13.450] [info] mg_041b9e3a runningState -> endTransition -> completeState
+[13.500] [info] start_46b5bbee: true, delay: 0.00, 13.5000 >= 13.5000, edge: none
+[13.500] [info] Trigger /------------------------------------------------
+[13.500] [info] Group 0:
+[13.500] [info] start_46b5bbee: true
+[13.500] [info] Trigger  ------------------------------------------------/
+[13.500] [info] follow_46b5bbee standbyState -> startTransition -> runningState
+[13.500] [info] act_follow_46b5bbee initState -> startTransition -> runningState
+[13.500] [info] start_6f69fb2e: true, delay: 0.00, 13.5000 >= 13.5000, edge: none
+[13.500] [info] Trigger /------------------------------------------------
+[13.500] [info] Group 0:
+[13.500] [info] start_6f69fb2e: true
+[13.500] [info] Trigger  ------------------------------------------------/
+[13.500] [info] follow_6f69fb2e standbyState -> startTransition -> runningState
+[13.500] [info] act_follow_6f69fb2e initState -> startTransition -> runningState
+[13.700] [info] Collision between 1ab61111 and 51032ace
+[13.700] [info] Collision between 899ad29a and c69ecef7
+[13.800] [info] Collision between 1ab61111 and 51032ace dissolved
+[13.850] [info] Collision between 0fb3d6d2 and 2d98a495
+[13.900] [info] Collision between 2d98a495 and 93b97027
+[13.950] [info] act_follow_0915c23a runningState -> endTransition -> completeState
+[13.950] [info] follow_0915c23a complete after 1 execution
+[13.950] [info] follow_0915c23a runningState -> endTransition -> completeState
+[13.950] [info] man_0915c23a runningState -> endTransition -> completeState
+[13.950] [info] mg_0915c23a complete after 1 execution
+[13.950] [info] mg_0915c23a runningState -> endTransition -> completeState
+[13.950] [info] Collision between 2d98a495 and b51a3d3c
+[13.950] [info] start_5f11c174: true, delay: 0.00, 13.9500 >= 13.9490, edge: none
+[13.950] [info] Trigger /------------------------------------------------
+[13.950] [info] Group 0:
+[13.950] [info] start_5f11c174: true
+[13.950] [info] Trigger  ------------------------------------------------/
+[13.950] [info] follow_5f11c174 standbyState -> startTransition -> runningState
+[13.950] [info] act_follow_5f11c174 initState -> startTransition -> runningState
+[13.950] [info] start_9d593027: true, delay: 0.00, 13.9500 >= 13.9490, edge: none
+[13.950] [info] Trigger /------------------------------------------------
+[13.950] [info] Group 0:
+[13.950] [info] start_9d593027: true
+[13.950] [info] Trigger  ------------------------------------------------/
+[13.950] [info] follow_9d593027 standbyState -> startTransition -> runningState
+[13.950] [info] act_follow_9d593027 initState -> startTransition -> runningState
+[14.000] [info] Collision between 2d98a495 and 8ec0a6ae
+[14.100] [info] Collision between 2d98a495 and 93b97027 dissolved
+[14.150] [info] Collision between 124d05dc and a91020ac
+[14.200] [info] Collision between 899ad29a and c69ecef7 dissolved
+[14.400] [info] act_follow_26a45222 runningState -> endTransition -> completeState
+[14.400] [info] follow_26a45222 complete after 1 execution
+[14.400] [info] follow_26a45222 runningState -> endTransition -> completeState
+[14.400] [info] man_26a45222 runningState -> endTransition -> completeState
+[14.400] [info] mg_26a45222 complete after 1 execution
+[14.400] [info] mg_26a45222 runningState -> endTransition -> completeState
+[14.400] [info] act_follow_c53868c7 runningState -> endTransition -> completeState
+[14.400] [info] follow_c53868c7 complete after 1 execution
+[14.400] [info] follow_c53868c7 runningState -> endTransition -> completeState
+[14.400] [info] man_c53868c7 runningState -> endTransition -> completeState
+[14.400] [info] mg_c53868c7 complete after 1 execution
+[14.400] [info] mg_c53868c7 runningState -> endTransition -> completeState
+[14.450] [info] act_follow_001e8066 runningState -> endTransition -> completeState
+[14.450] [info] follow_001e8066 complete after 1 execution
+[14.450] [info] follow_001e8066 runningState -> endTransition -> completeState
+[14.450] [info] man_001e8066 runningState -> endTransition -> completeState
+[14.450] [info] mg_001e8066 complete after 1 execution
+[14.450] [info] mg_001e8066 runningState -> endTransition -> completeState
+[14.550] [info] Collision between 124d05dc and a91020ac dissolved
+[14.900] [info] act_follow_75d67664 runningState -> endTransition -> completeState
+[14.900] [info] follow_75d67664 complete after 1 execution
+[14.900] [info] follow_75d67664 runningState -> endTransition -> completeState
+[14.900] [info] man_75d67664 runningState -> endTransition -> completeState
+[14.900] [info] mg_75d67664 complete after 1 execution
+[14.900] [info] mg_75d67664 runningState -> endTransition -> completeState
+[14.950] [info] start_f8feea7f: true, delay: 0.00, 14.9500 >= 14.9490, edge: none
+[14.950] [info] Trigger /------------------------------------------------
+[14.950] [info] Group 0:
+[14.950] [info] start_f8feea7f: true
+[14.950] [info] Trigger  ------------------------------------------------/
+[14.950] [info] follow_f8feea7f standbyState -> startTransition -> runningState
+[14.950] [info] act_follow_f8feea7f initState -> startTransition -> runningState
+[15.150] [info] Collision between 8ec0a6ae and c69ecef7
+[15.200] [info] Collision between b51a3d3c and c69ecef7
+[15.250] [info] Collision between 4d889771 and 899ad29a
+[15.300] [info] Collision between 0fb3d6d2 and c69ecef7
+[15.350] [info] Collision between 2d98a495 and c69ecef7
+[15.400] [info] act_follow_507b9edf runningState -> endTransition -> completeState
+[15.400] [info] follow_507b9edf complete after 1 execution
+[15.400] [info] follow_507b9edf runningState -> endTransition -> completeState
+[15.400] [info] man_507b9edf runningState -> endTransition -> completeState
+[15.400] [info] mg_507b9edf complete after 1 execution
+[15.400] [info] mg_507b9edf runningState -> endTransition -> completeState
+[15.400] [info] Collision between 4d889771 and 899ad29a dissolved
+[15.700] [info] Collision between 2d98a495 and c69ecef7 dissolved
+[15.750] [info] Collision between 38fdf31a and a91020ac
+[15.750] [info] Collision between c69ecef7 and f8cdbed0
+[15.800] [info] Collision between b51a3d3c and c69ecef7 dissolved
+[15.800] [info] Collision between c69ecef7 and f8cdbed0 dissolved
+[15.900] [info] act_follow_70b3ed49 runningState -> endTransition -> completeState
+[15.900] [info] follow_70b3ed49 complete after 1 execution
+[15.900] [info] follow_70b3ed49 runningState -> endTransition -> completeState
+[15.900] [info] man_70b3ed49 runningState -> endTransition -> completeState
+[15.900] [info] mg_70b3ed49 complete after 1 execution
+[15.900] [info] mg_70b3ed49 runningState -> endTransition -> completeState
+[15.900] [info] Collision between 51032ace and ba1b0f1e
+[15.950] [info] Collision between 4d889771 and f8cdbed0
+[15.950] [info] start_29aa228a: true, delay: 0.00, 15.9500 >= 15.9490, edge: none
+[15.950] [info] Trigger /------------------------------------------------
+[15.950] [info] Group 0:
+[15.950] [info] start_29aa228a: true
+[15.950] [info] Trigger  ------------------------------------------------/
+[15.950] [info] follow_29aa228a standbyState -> startTransition -> runningState
+[15.950] [info] act_follow_29aa228a initState -> startTransition -> runningState
+[15.950] [info] start_639197f3: true, delay: 0.00, 15.9500 >= 15.9490, edge: none
+[15.950] [info] Trigger /------------------------------------------------
+[15.950] [info] Group 0:
+[15.950] [info] start_639197f3: true
+[15.950] [info] Trigger  ------------------------------------------------/
+[15.950] [info] follow_639197f3 standbyState -> startTransition -> runningState
+[15.950] [info] act_follow_639197f3 initState -> startTransition -> runningState
+[16.400] [info] act_follow_d3c398e8 runningState -> endTransition -> completeState
+[16.400] [info] follow_d3c398e8 complete after 1 execution
+[16.400] [info] follow_d3c398e8 runningState -> endTransition -> completeState
+[16.400] [info] man_d3c398e8 runningState -> endTransition -> completeState
+[16.400] [info] mg_d3c398e8 complete after 1 execution
+[16.400] [info] mg_d3c398e8 runningState -> endTransition -> completeState
+[16.550] [info] Collision between 93b97027 and ba1b0f1e
+[16.700] [info] Collision between 0fb3d6d2 and 124d05dc
+[16.700] [info] Collision between 124d05dc and 2d98a495
+[16.700] [info] Collision between 38fdf31a and a91020ac dissolved
+[16.800] [info] Collision between 124d05dc and b51a3d3c
+[16.850] [info] Collision between 124d05dc and 8ec0a6ae
+[17.000] [info] start_303f4eb8: true, delay: 0.00, 17.0000 >= 16.9990, edge: none
+[17.000] [info] Trigger /------------------------------------------------
+[17.000] [info] Group 0:
+[17.000] [info] start_303f4eb8: true
+[17.000] [info] Trigger  ------------------------------------------------/
+[17.000] [info] follow_303f4eb8 standbyState -> startTransition -> runningState
+[17.000] [info] act_follow_303f4eb8 initState -> startTransition -> runningState
+[17.000] [info] start_7c026894: true, delay: 0.00, 17.0000 >= 16.9990, edge: none
+[17.000] [info] Trigger /------------------------------------------------
+[17.000] [info] Group 0:
+[17.000] [info] start_7c026894: true
+[17.000] [info] Trigger  ------------------------------------------------/
+[17.000] [info] follow_7c026894 standbyState -> startTransition -> runningState
+[17.000] [info] act_follow_7c026894 initState -> startTransition -> runningState
+[17.150] [info] Collision between 38fdf31a and 899ad29a
+[17.200] [info] Collision between 124d05dc and c69ecef7
+[17.350] [info] Collision between 4584401b and cecaf6c9
+[17.450] [info] Collision between 4584401b and cecaf6c9 dissolved
+[17.500] [info] act_follow_9fa1ed5c runningState -> endTransition -> completeState
+[17.500] [info] follow_9fa1ed5c complete after 1 execution
+[17.500] [info] follow_9fa1ed5c runningState -> endTransition -> completeState
+[17.500] [info] man_9fa1ed5c runningState -> endTransition -> completeState
+[17.500] [info] mg_9fa1ed5c complete after 1 execution
+[17.500] [info] mg_9fa1ed5c runningState -> endTransition -> completeState
+[17.500] [info] start_ab78cec1: true, delay: 0.00, 17.5000 >= 17.5000, edge: none
+[17.500] [info] Trigger /------------------------------------------------
+[17.500] [info] Group 0:
+[17.500] [info] start_ab78cec1: true
+[17.500] [info] Trigger  ------------------------------------------------/
+[17.500] [info] follow_ab78cec1 standbyState -> startTransition -> runningState
+[17.500] [info] act_follow_ab78cec1 initState -> startTransition -> runningState
+[17.550] [info] Collision between 38fdf31a and 899ad29a dissolved
+[18.000] [info] start_4e605b16: true, delay: 0.00, 18.0000 >= 18.0000, edge: none
+[18.000] [info] Trigger /------------------------------------------------
+[18.000] [info] Group 0:
+[18.000] [info] start_4e605b16: true
+[18.000] [info] Trigger  ------------------------------------------------/
+[18.000] [info] follow_4e605b16 standbyState -> startTransition -> runningState
+[18.000] [info] act_follow_4e605b16 initState -> startTransition -> runningState
+[18.000] [info] start_cc75c650: true, delay: 0.00, 18.0000 >= 18.0000, edge: none
+[18.000] [info] Trigger /------------------------------------------------
+[18.000] [info] Group 0:
+[18.000] [info] start_cc75c650: true
+[18.000] [info] Trigger  ------------------------------------------------/
+[18.000] [info] follow_cc75c650 standbyState -> startTransition -> runningState
+[18.000] [info] act_follow_cc75c650 initState -> startTransition -> runningState
+[18.200] [info] Collision between 38fdf31a and 8ec0a6ae
+[18.250] [info] Collision between 124d05dc and 38fdf31a
+[18.300] [info] Collision between 38fdf31a and b51a3d3c
+[18.350] [info] Collision between 0fb3d6d2 and 38fdf31a
+[18.400] [info] Collision between 2d98a495 and 38fdf31a
+[18.450] [info] act_follow_6f69fb2e runningState -> endTransition -> completeState
+[18.450] [info] follow_6f69fb2e complete after 1 execution
+[18.450] [info] follow_6f69fb2e runningState -> endTransition -> completeState
+[18.450] [info] man_6f69fb2e runningState -> endTransition -> completeState
+[18.450] [info] mg_6f69fb2e complete after 1 execution
+[18.450] [info] mg_6f69fb2e runningState -> endTransition -> completeState
+[18.450] [info] Collision between 38fdf31a and c69ecef7
+[18.750] [info] Collision between 2d98a495 and 38fdf31a dissolved
+[18.900] [info] Collision between 6f69fb2e and b8ee9c66
+[18.950] [info] act_follow_46b5bbee runningState -> endTransition -> completeState
+[18.950] [info] follow_46b5bbee complete after 1 execution
+[18.950] [info] follow_46b5bbee runningState -> endTransition -> completeState
+[18.950] [info] man_46b5bbee runningState -> endTransition -> completeState
+[18.950] [info] mg_46b5bbee complete after 1 execution
+[18.950] [info] mg_46b5bbee runningState -> endTransition -> completeState
+[18.950] [info] act_follow_639197f3 runningState -> endTransition -> completeState
+[18.950] [info] follow_639197f3 complete after 1 execution
+[18.950] [info] follow_639197f3 runningState -> endTransition -> completeState
+[18.950] [info] man_639197f3 runningState -> endTransition -> completeState
+[18.950] [info] mg_639197f3 complete after 1 execution
+[18.950] [info] mg_639197f3 runningState -> endTransition -> completeState
+[18.950] [info] act_follow_c67476b6 runningState -> endTransition -> completeState
+[18.950] [info] follow_c67476b6 complete after 1 execution
+[18.950] [info] follow_c67476b6 runningState -> endTransition -> completeState
+[18.950] [info] man_c67476b6 runningState -> endTransition -> completeState
+[18.950] [info] mg_c67476b6 complete after 1 execution
+[18.950] [info] mg_c67476b6 runningState -> endTransition -> completeState
+[19.150] [info] Collision between 22d4f74b and 639197f3
+[19.350] [info] Collision between 6f69fb2e and b8ee9c66 dissolved
+[19.450] [info] Collision between 46b5bbee and 5f11c174
+[19.600] [info] Collision between 22d4f74b and 639197f3 dissolved
+[19.650] [info] Collision between 26a45222 and 70b3ed49
+[19.900] [info] act_follow_ego runningState -> endTransition -> completeState
+[19.900] [info] follow_ego complete after 1 execution
+[19.900] [info] follow_ego runningState -> endTransition -> completeState
+[19.900] [info] man_ego runningState -> endTransition -> completeState
+[19.900] [info] mg_ego complete after 1 execution
+[19.900] [info] mg_ego runningState -> endTransition -> completeState
+[19.900] [info] act_follow_00d5f1e6 runningState -> endTransition -> completeState
+[19.900] [info] follow_00d5f1e6 complete after 1 execution
+[19.900] [info] follow_00d5f1e6 runningState -> endTransition -> completeState
+[19.900] [info] man_00d5f1e6 runningState -> endTransition -> completeState
+[19.900] [info] mg_00d5f1e6 complete after 1 execution
+[19.900] [info] mg_00d5f1e6 runningState -> endTransition -> completeState
+[19.900] [info] act_follow_303f4eb8 runningState -> endTransition -> completeState
+[19.900] [info] follow_303f4eb8 complete after 1 execution
+[19.900] [info] follow_303f4eb8 runningState -> endTransition -> completeState
+[19.900] [info] man_303f4eb8 runningState -> endTransition -> completeState
+[19.900] [info] mg_303f4eb8 complete after 1 execution
+[19.900] [info] mg_303f4eb8 runningState -> endTransition -> completeState
+[19.900] [info] act_follow_437fe13d runningState -> endTransition -> completeState
+[19.900] [info] follow_437fe13d complete after 1 execution
+[19.900] [info] follow_437fe13d runningState -> endTransition -> completeState
+[19.900] [info] man_437fe13d runningState -> endTransition -> completeState
+[19.900] [info] mg_437fe13d complete after 1 execution
+[19.900] [info] mg_437fe13d runningState -> endTransition -> completeState
+[19.900] [info] act_follow_7c026894 runningState -> endTransition -> completeState
+[19.900] [info] follow_7c026894 complete after 1 execution
+[19.900] [info] follow_7c026894 runningState -> endTransition -> completeState
+[19.900] [info] man_7c026894 runningState -> endTransition -> completeState
+[19.900] [info] mg_7c026894 complete after 1 execution
+[19.900] [info] mg_7c026894 runningState -> endTransition -> completeState
+[19.900] [info] act_follow_ed634e83 runningState -> endTransition -> completeState
+[19.900] [info] follow_ed634e83 complete after 1 execution
+[19.900] [info] follow_ed634e83 runningState -> endTransition -> completeState
+[19.900] [info] man_ed634e83 runningState -> endTransition -> completeState
+[19.900] [info] mg_ed634e83 complete after 1 execution
+[19.900] [info] mg_ed634e83 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_22d4f74b runningState -> endTransition -> completeState
+[19.950] [info] follow_22d4f74b complete after 1 execution
+[19.950] [info] follow_22d4f74b runningState -> endTransition -> completeState
+[19.950] [info] man_22d4f74b runningState -> endTransition -> completeState
+[19.950] [info] mg_22d4f74b complete after 1 execution
+[19.950] [info] mg_22d4f74b runningState -> endTransition -> completeState
+[19.950] [info] act_follow_29aa228a runningState -> endTransition -> completeState
+[19.950] [info] follow_29aa228a complete after 1 execution
+[19.950] [info] follow_29aa228a runningState -> endTransition -> completeState
+[19.950] [info] man_29aa228a runningState -> endTransition -> completeState
+[19.950] [info] mg_29aa228a complete after 1 execution
+[19.950] [info] mg_29aa228a runningState -> endTransition -> completeState
+[19.950] [info] act_follow_4e605b16 runningState -> endTransition -> completeState
+[19.950] [info] follow_4e605b16 complete after 1 execution
+[19.950] [info] follow_4e605b16 runningState -> endTransition -> completeState
+[19.950] [info] man_4e605b16 runningState -> endTransition -> completeState
+[19.950] [info] mg_4e605b16 complete after 1 execution
+[19.950] [info] mg_4e605b16 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_5f11c174 runningState -> endTransition -> completeState
+[19.950] [info] follow_5f11c174 complete after 1 execution
+[19.950] [info] follow_5f11c174 runningState -> endTransition -> completeState
+[19.950] [info] man_5f11c174 runningState -> endTransition -> completeState
+[19.950] [info] mg_5f11c174 complete after 1 execution
+[19.950] [info] mg_5f11c174 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_9d593027 runningState -> endTransition -> completeState
+[19.950] [info] follow_9d593027 complete after 1 execution
+[19.950] [info] follow_9d593027 runningState -> endTransition -> completeState
+[19.950] [info] man_9d593027 runningState -> endTransition -> completeState
+[19.950] [info] mg_9d593027 complete after 1 execution
+[19.950] [info] mg_9d593027 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_ab78cec1 runningState -> endTransition -> completeState
+[19.950] [info] follow_ab78cec1 complete after 1 execution
+[19.950] [info] follow_ab78cec1 runningState -> endTransition -> completeState
+[19.950] [info] man_ab78cec1 runningState -> endTransition -> completeState
+[19.950] [info] mg_ab78cec1 complete after 1 execution
+[19.950] [info] mg_ab78cec1 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_b8ee9c66 runningState -> endTransition -> completeState
+[19.950] [info] follow_b8ee9c66 complete after 1 execution
+[19.950] [info] follow_b8ee9c66 runningState -> endTransition -> completeState
+[19.950] [info] man_b8ee9c66 runningState -> endTransition -> completeState
+[19.950] [info] mg_b8ee9c66 complete after 1 execution
+[19.950] [info] mg_b8ee9c66 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_cc75c650 runningState -> endTransition -> completeState
+[19.950] [info] follow_cc75c650 complete after 1 execution
+[19.950] [info] follow_cc75c650 runningState -> endTransition -> completeState
+[19.950] [info] man_cc75c650 runningState -> endTransition -> completeState
+[19.950] [info] mg_cc75c650 complete after 1 execution
+[19.950] [info] mg_cc75c650 runningState -> endTransition -> completeState
+[19.950] [info] act_follow_f8feea7f runningState -> endTransition -> completeState
+[19.950] [info] follow_f8feea7f complete after 1 execution
+[19.950] [info] follow_f8feea7f runningState -> endTransition -> completeState
+[19.950] [info] man_f8feea7f runningState -> endTransition -> completeState
+[19.950] [info] mg_f8feea7f complete after 1 execution
+[19.950] [info] mg_f8feea7f runningState -> endTransition -> completeState
+[19.950] [info] replay_act runningState -> endTransition -> completeState
+[19.950] [info] replay runningState -> endTransition -> completeState
+[20.050] [info] Collision between 46b5bbee and 5f11c174 dissolved
+[20.350] [info] Collision between 6cec6965 and 7bb459d7
+[20.500] [info] stop: true, delay: 0.00, 20.5000 > 20.4500, edge: none
+[20.500] [info] Trigger /------------------------------------------------
+[20.500] [info] Group 0:
+[20.500] [info] stop: true
+[20.500] [info] Trigger  ------------------------------------------------/
+[20.500] [info] storyBoard runningState -> stopTransition -> completeState
+[20.500] [info] Closing

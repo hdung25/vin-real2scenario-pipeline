@@ -1,0 +1,1155 @@
+{
+ "scene": "scene-0103",
+ "source": "nuscenes:scene-0103",
+ "agents": 98,
+ "agents_total": 100,
+ "duration_s": 19.4,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "dc762bf1",
+  "category": "car",
+  "min_ttc": null,
+  "t_min_ttc": null,
+  "min_thw": 5.55,
+  "min_gap": 9.94,
+  "risk_s": 11.1,
+  "type": "cut_in",
+  "t_event": 8.699999999999998
+ },
+ "ranking": [
+  {
+   "id": "c283b224",
+   "category": "car",
+   "min_ttc": 15.02,
+   "t_min_ttc": 0.1,
+   "min_thw": 4.2,
+   "min_gap": 37.23,
+   "risk_s": 8.4,
+   "type": "lead_follow",
+   "t_event": null
+  },
+  {
+   "id": "dc762bf1",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": 5.55,
+   "min_gap": 9.94,
+   "risk_s": 11.1,
+   "type": "cut_in",
+   "t_event": 8.699999999999998
+  },
+  {
+   "id": "007842c9",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "045cd82a",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "06ff24b7",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "0bfc7d40",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "1377fe42",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "143ecd5e",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": null,
+   "min_clearance": 1.69,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 15.05,
+   "fcw": false,
+   "aeb": false,
+   "first_aeb_t": null,
+   "max_decel": 3.5,
+   "collision": false,
+   "min_clearance": 2.08,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "PASS"
+  }
+ },
+ "variants": [
+  {
+   "name": "scene-0103_v000",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": 0.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 15.05,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v000.xosc",
+   "xosc_sut": "variants/scene-0103_v000_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v001",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": 0.0,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 0.5,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 2.64,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v001.xosc",
+   "xosc_sut": "variants/scene-0103_v001_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v002",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": 0.0,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.9
+   },
+   "sut": {
+    "min_ttc": 2.79,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v002.xosc",
+   "xosc_sut": "variants/scene-0103_v002_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v003",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": 0.0,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.8
+   },
+   "sut": {
+    "min_ttc": 2.87,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v003.xosc",
+   "xosc_sut": "variants/scene-0103_v003_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v004",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": 0.0,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.8
+   },
+   "sut": {
+    "min_ttc": 2.91,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v004.xosc",
+   "xosc_sut": "variants/scene-0103_v004_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v005",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -1.5,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 15.05,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v005.xosc",
+   "xosc_sut": "variants/scene-0103_v005_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v006",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -1.5,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 0.14,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 2.75,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v006.xosc",
+   "xosc_sut": "variants/scene-0103_v006_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v007",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -1.5,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.6
+   },
+   "sut": {
+    "min_ttc": 2.91,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v007.xosc",
+   "xosc_sut": "variants/scene-0103_v007_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v008",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -1.5,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.6
+   },
+   "sut": {
+    "min_ttc": 3.02,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v008.xosc",
+   "xosc_sut": "variants/scene-0103_v008_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v009",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -1.5,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.6
+   },
+   "sut": {
+    "min_ttc": 3.02,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v009.xosc",
+   "xosc_sut": "variants/scene-0103_v009_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v010",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -3.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 15.05,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v010.xosc",
+   "xosc_sut": "variants/scene-0103_v010_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v011",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -3.0,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.7
+   },
+   "sut": {
+    "min_ttc": 2.86,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v011.xosc",
+   "xosc_sut": "variants/scene-0103_v011_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v012",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -3.0,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.4
+   },
+   "sut": {
+    "min_ttc": 3.08,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v012.xosc",
+   "xosc_sut": "variants/scene-0103_v012_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v013",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -3.0,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.4
+   },
+   "sut": {
+    "min_ttc": 3.15,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v013.xosc",
+   "xosc_sut": "variants/scene-0103_v013_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v014",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -3.0,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.4
+   },
+   "sut": {
+    "min_ttc": 3.23,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v014.xosc",
+   "xosc_sut": "variants/scene-0103_v014_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v015",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -4.5,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 15.05,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v015.xosc",
+   "xosc_sut": "variants/scene-0103_v015_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v016",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -4.5,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.4
+   },
+   "sut": {
+    "min_ttc": 3.0,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v016.xosc",
+   "xosc_sut": "variants/scene-0103_v016_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v017",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -4.5,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.1
+   },
+   "sut": {
+    "min_ttc": 3.31,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v017.xosc",
+   "xosc_sut": "variants/scene-0103_v017_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v018",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -4.5,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.1
+   },
+   "sut": {
+    "min_ttc": 3.41,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v018.xosc",
+   "xosc_sut": "variants/scene-0103_v018_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v019",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -4.5,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.1
+   },
+   "sut": {
+    "min_ttc": 3.42,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v019.xosc",
+   "xosc_sut": "variants/scene-0103_v019_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v020",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -6.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.69,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 15.05,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v020.xosc",
+   "xosc_sut": "variants/scene-0103_v020_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v021",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -6.0,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 12.0
+   },
+   "sut": {
+    "min_ttc": 3.21,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v021.xosc",
+   "xosc_sut": "variants/scene-0103_v021_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v022",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -6.0,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 11.8
+   },
+   "sut": {
+    "min_ttc": 3.48,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v022.xosc",
+   "xosc_sut": "variants/scene-0103_v022_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v023",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -6.0,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 11.8
+   },
+   "sut": {
+    "min_ttc": 3.53,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v023.xosc",
+   "xosc_sut": "variants/scene-0103_v023_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0103_v024",
+   "family": "cut_in",
+   "agent": "dc762bf1",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -6.0,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 11.8
+   },
+   "sut": {
+    "min_ttc": 3.59,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 2.08,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0103_v024.xosc",
+   "xosc_sut": "variants/scene-0103_v024_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  }
+ ],
+ "replay": {
+  "ade_mean": 0.013,
+  "fde_mean": 0.0,
+  "max": 0.1,
+  "entities": {
+   "ego": 0.095,
+   "007842c9": 0.021,
+   "045cd82a": 0.059,
+   "06ff24b7": 0.041,
+   "0bfc7d40": 0.032,
+   "1377fe42": 0.014,
+   "143ecd5e": 0.013,
+   "19f5d517": 0.024,
+   "1e4a740f": 0.01,
+   "1f8d7e84": 0.023,
+   "200c440c": 0.075,
+   "2a42fd0e": 0.021,
+   "2cc84e32": 0.035,
+   "2ef4b4d2": 0.043,
+   "34923240": 0.004,
+   "3620feb0": 0.047,
+   "377df4ee": 0.018,
+   "48d06a26": 0.023,
+   "4a8058d0": 0.017,
+   "4bee849a": 0.008,
+   "6346de1c": 0.033,
+   "6702a65b": 0.04,
+   "68dbf490": 0.009,
+   "713b6bed": 0.02,
+   "723af3d2": 0.019,
+   "7328a1be": 0.01,
+   "7581fd7e": 0.039,
+   "802bbdc2": 0.059,
+   "8096b5ad": 0.019,
+   "84755505": 0.017,
+   "898c8b3c": 0.002,
+   "8ce4fe54": 0.045,
+   "9439a241": 0.037,
+   "96c353e8": 0.015,
+   "9c5151b3": 0.084,
+   "9e5f09bc": 0.032,
+   "a6ca1e8c": 0.052,
+   "b9df4a85": 0.012,
+   "c283b224": 0.191,
+   "c7bb896c": 0.025,
+   "d0f5aace": 0.03,
+   "db7d6569": 0.013,
+   "dc762bf1": 0.098,
+   "dce1fda2": 0.076,
+   "e561b606": 0.024,
+   "e73ba8fa": 0.023,
+   "eaaf6076": 0.049,
+   "ec0e6425": 0.067,
+   "f1335e8d": 0.04,
+   "f2d9e6f1": 0.012,
+   "f3995943": 0.095,
+   "f4af7fd2": 0.022,
+   "f5c0c196": 0.011,
+   "f7f666bf": 0.013,
+   "0809d64d": 0.014,
+   "093b61d7": 0.005,
+   "09810748": 0.008,
+   "16397018": 0.015,
+   "185cc5e6": 0.019,
+   "26a4275a": 0.003,
+   "2a8a8fc6": 0.021,
+   "320dfa37": 0.041,
+   "34aaf645": 0.032,
+   "3b19bb63": 0.01,
+   "3c7331d1": 0.017,
+   "445d910b": 0.008,
+   "4ce8f379": 0.009,
+   "5d77c275": 0.023,
+   "5dd3f119": 0.031,
+   "608f6c85": 0.024,
+   "6310d2eb": 0.03,
+   "63e58aab": 0.025,
+   "68a40df2": 0.007,
+   "6e71a9ce": 0.021,
+   "72137291": 0.025,
+   "84d4bf98": 0.023,
+   "91631b13": 0.046,
+   "996d9e03": 0.013,
+   "99fbf1b9": 0.01,
+   "a14ab892": 0.007,
+   "a67af729": 0.088,
+   "ab2c4151": 0.101,
+   "ab8d210d": 0.009,
+   "abdeb2ae": 0.037,
+   "ad2ae385": 0.016,
+   "b3412553": 0.025,
+   "bc6bc2b0": 0.008,
+   "bd1c40bd": 0.034,
+   "c1fe224b": 0.018,
+   "c34cb46c": 0.014,
+   "c6439c06": 0.034,
+   "cb86f244": 0.023,
+   "e147a4c0": 0.007,
+   "ead6a822": 0.022,
+   "f1010738": 0.022,
+   "f2ae958a": 0.021,
+   "fa107c6d": 0.025,
+   "fef3f0c1": 0.046,
+   "ff7dc6c9": 0.014
+  },
+  "keyframe_mean_m": 0.03,
+  "keyframe_p95_m": 0.098,
+  "keyframes": 2001
+ },
+ "summary": {
+  "variants_total": 25,
+  "variants_valid": 25,
+  "open_loop_collisions": 18,
+  "sut_pass": 25,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.013,
+  "keyframe_err_m": 0.03,
+  "esmini_agreement": "50/50"
+ }
+}

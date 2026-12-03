@@ -1,0 +1,9 @@
+[synthetic_cutin] agents=2 critical=cutin01 (cut_in) SUT base=PASS
+  replay ADE mean = 0.0 m
+  variants: {'variants_total': 25, 'variants_valid': 25, 'open_loop_collisions': 20, 'sut_pass': 18, 'sut_aeb': 7, 'sut_fail': 0, 'sut_struck_while_stopped': 0, 'replay_ade_m': 0.0, 'keyframe_err_m': 0.022, 'esmini_agreement': '50/50'}
+[synthetic_lead_brake] agents=3 critical=lead02 (lead_brake) SUT base=PASS
+  replay ADE mean = 0.001 m
+  variants: {'variants_total': 25, 'variants_valid': 20, 'open_loop_collisions': 10, 'sut_pass': 20, 'sut_aeb': 0, 'sut_fail': 0, 'sut_struck_while_stopped': 0, 'replay_ade_m': 0.001, 'keyframe_err_m': 0.041, 'esmini_agreement': '39/40'}
+[synthetic_crossing] agents=2 critical=ped03 (crossing) SUT base=AEB
+  replay ADE mean = 0.0 m
+  variants: {'variants_total': 25, 'variants_valid': 25, 'open_loop_collisions': 3, 'sut_pass': 7, 'sut_aeb': 17, 'sut_fail': 1, 'sut_struck_while_stopped': 0, 'replay_ade_m': 0.0, 'keyframe_err_m': 0.038, 'esmini_agreement': '48/50'}

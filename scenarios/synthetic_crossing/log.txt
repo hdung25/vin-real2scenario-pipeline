@@ -1,0 +1,135 @@
+esmini GIT REV: v3.12.1-0-b776510d
+esmini GIT TAG: v3.12.1
+esmini GIT BRANCH: tags/v3.12.1^0
+esmini BUILD VERSION: 6502
+[] [info] Loaded D:\real2sim\scenarios\synthetic_crossing\scene.xosc
+[2026-11-26 12:48:33]
+[] [info] Player options: --osc D:\real2sim\scenarios\synthetic_crossing\scene.xosc --camera_mode orbit --csv_logger D:\real2sim\scenarios\synthetic_crossing\replay.csv --collision --disable_stdout --fixed_timestep 0.05 --ground_plane auto --headless --info_text 1 --logfile_path log.txt --log_level info --text_scale 1.0 --traj_filter 0.1 --light_mode auto 
+[] [info] Run simulation decoupled from realtime, with fixed timestep: 0.05
+[] [info] Generated seed 1375421402
+[] [info] Loading D:/real2sim/scenarios/synthetic_crossing/scene.xosc (v1.3)
+[] [info] 0 variables
+[] [info] Loaded OpenDRIVE: road.xodr
+[] [info] Non zero vehicle rear axle x offset: 1.22 found for ego. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_white.osgb:
+[] [info]   car_white.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_crossing/./car_white.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_white.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_crossing/../models/./car_white.osgb
+[] [warn] 3D model car_white.osgb not located, using specified file path
+[] [info] Assigned 3D model car_white.osgb to vehicle ego
+[] [info] Add and deactivate new object "ego" (id 0)
+[] [info] 3D model search paths attempted for file walkman.osgb:
+[] [info]   walkman.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_crossing/./walkman.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./walkman.osgb
+[] [warn] 3D model walkman.osgb not located, using specified file path
+[] [info] Add and deactivate new object "ped03" (id 1)
+[] [info] Non zero vehicle rear axle x offset: 1.35 found for parked03. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_crossing/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_crossing/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle parked03
+[] [info] Add and deactivate new object "parked03" (id 2)
+[] [info] 0 parameters
+[0.000] [info] Log all vehicle data in csv file
+[0.000] [info] Init ego TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ego New position:
+[0.000] [info] Pos(30.00, -1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -1 s 30.00 offset -0.00 t -1.75
+[0.000] [info] Init ego TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init ped03 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ped03 New position:
+[0.000] [info] Pos(-1020.00, -1000.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -4 s 0.00 offset -987.75 t -1000.00
+[0.000] [info] Init ped03 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init parked03 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] parked03 New position:
+[0.000] [info] Pos(85.00, -5.35, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -2 s 85.00 offset -0.10 t -5.35
+[0.000] [info] Init parked03 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] storyBoard initState -> startTransition -> runningState
+[0.000] [info] replay initState -> startTransition -> runningState
+[0.000] [info] replay_act initState -> initToStandbyTransition -> standbyState
+[0.000] [info] act_start: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] act_start: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] replay_act standbyState -> startTransition -> runningState
+[0.000] [info] mg_ego initState -> startTransition -> runningState
+[0.000] [info] man_ego initState -> startTransition -> runningState
+[0.000] [info] follow_ego initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_ped03 initState -> startTransition -> runningState
+[0.000] [info] man_ped03 initState -> startTransition -> runningState
+[0.000] [info] follow_ped03 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] man_appear_ped03 initState -> startTransition -> runningState
+[0.000] [info] appear_ped03 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_parked03 initState -> startTransition -> runningState
+[0.000] [info] man_parked03 initState -> startTransition -> runningState
+[0.000] [info] follow_parked03 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] start_ego: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_ego: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_ego standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_ego initState -> startTransition -> runningState
+[0.000] [info] start_parked03: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_parked03: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_parked03 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_parked03 initState -> startTransition -> runningState
+[1.800] [info] start_appear_ped03: true, delay: 0.00, 1.8000 >= 1.8000, edge: none
+[1.800] [info] Trigger /------------------------------------------------
+[1.800] [info] Group 0:
+[1.800] [info] start_appear_ped03: true
+[1.800] [info] Trigger  ------------------------------------------------/
+[1.800] [info] appear_ped03 standbyState -> startTransition -> runningState
+[1.800] [info] act_appear_ped03 initState -> startTransition -> runningState
+[1.800] [info] Starting teleport Action
+[1.800] [info] ped03 New position:
+[1.800] [info] Pos(92.00, -7.75, 0.00) Rot(1.57, 0.00, 0.00) roadId 0 laneId -3 s 92.00 offset 1.00 t -7.75
+[1.800] [info] act_appear_ped03 runningState -> endTransition -> completeState
+[1.800] [info] appear_ped03 complete after 1 execution
+[1.800] [info] appear_ped03 runningState -> endTransition -> completeState
+[1.800] [info] man_appear_ped03 runningState -> endTransition -> completeState
+[2.000] [info] start_ped03: true, delay: 0.00, 2.0000 >= 1.9990, edge: none
+[2.000] [info] Trigger /------------------------------------------------
+[2.000] [info] Group 0:
+[2.000] [info] start_ped03: true
+[2.000] [info] Trigger  ------------------------------------------------/
+[2.000] [info] follow_ped03 standbyState -> startTransition -> runningState
+[2.000] [info] act_follow_ped03 initState -> startTransition -> runningState
+[10.000] [info] act_follow_ego runningState -> endTransition -> completeState
+[10.000] [info] follow_ego complete after 1 execution
+[10.000] [info] follow_ego runningState -> endTransition -> completeState
+[10.000] [info] man_ego runningState -> endTransition -> completeState
+[10.000] [info] mg_ego complete after 1 execution
+[10.000] [info] mg_ego runningState -> endTransition -> completeState
+[10.000] [info] act_follow_ped03 runningState -> endTransition -> completeState
+[10.000] [info] follow_ped03 complete after 1 execution
+[10.000] [info] follow_ped03 runningState -> endTransition -> completeState
+[10.000] [info] man_ped03 runningState -> endTransition -> completeState
+[10.000] [info] mg_ped03 complete after 1 execution
+[10.000] [info] mg_ped03 runningState -> endTransition -> completeState
+[10.000] [info] act_follow_parked03 runningState -> endTransition -> completeState
+[10.000] [info] follow_parked03 complete after 1 execution
+[10.000] [info] follow_parked03 runningState -> endTransition -> completeState
+[10.000] [info] man_parked03 runningState -> endTransition -> completeState
+[10.000] [info] mg_parked03 complete after 1 execution
+[10.000] [info] mg_parked03 runningState -> endTransition -> completeState
+[10.000] [info] replay_act runningState -> endTransition -> completeState
+[10.000] [info] replay runningState -> endTransition -> completeState
+[10.550] [info] stop: true, delay: 0.00, 10.5500 > 10.5000, edge: none
+[10.550] [info] Trigger /------------------------------------------------
+[10.550] [info] Group 0:
+[10.550] [info] stop: true
+[10.550] [info] Trigger  ------------------------------------------------/
+[10.550] [info] storyBoard runningState -> stopTransition -> completeState
+[10.550] [info] Closing

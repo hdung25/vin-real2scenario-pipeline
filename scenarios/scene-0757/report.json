@@ -1,0 +1,180 @@
+{
+ "scene": "scene-0757",
+ "source": "nuscenes:scene-0757",
+ "agents": 24,
+ "agents_total": 24,
+ "duration_s": 19.8,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "0c3833f7",
+  "category": "car",
+  "min_ttc": null,
+  "t_min_ttc": null,
+  "min_thw": null,
+  "min_gap": null,
+  "risk_s": null,
+  "type": "other",
+  "t_event": null
+ },
+ "ranking": [
+  {
+   "id": "0c3833f7",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "11ae2169",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "2a318666",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "2c74f278",
+   "category": "truck",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "38798e42",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "3ca372ae",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "415f26c9",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "58350757",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": null,
+   "min_clearance": 0.27,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 6.16,
+   "fcw": false,
+   "aeb": false,
+   "first_aeb_t": null,
+   "max_decel": 1.2,
+   "collision": false,
+   "min_clearance": 0.27,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "PASS"
+  }
+ },
+ "variants": [],
+ "replay": {
+  "ade_mean": 0.006,
+  "fde_mean": 0.0,
+  "max": 0.099,
+  "entities": {
+   "ego": 0.027,
+   "0c3833f7": 0.038,
+   "11ae2169": 0.039,
+   "2a318666": 0.0,
+   "2c74f278": 0.038,
+   "38798e42": 0.051,
+   "3ca372ae": 0.019,
+   "415f26c9": 0.01,
+   "58350757": 0.087,
+   "59064285": 0.134,
+   "82d68006": 0.051,
+   "89f39b68": 0.085,
+   "99319955": 0.045,
+   "b327acc1": 0.049,
+   "ba9b5157": 0.023,
+   "c02e9190": 0.023,
+   "c27a467c": 0.028,
+   "dbac6d80": 0.051,
+   "e75bb479": 0.072,
+   "eb28d3ee": 0.033,
+   "fa6a5ac3": 0.03,
+   "fc42158d": 0.033,
+   "ff8706c3": 0.044,
+   "3c16d699": 0.007,
+   "4b086f65": 0.005
+  },
+  "keyframe_mean_m": 0.039,
+  "keyframe_p95_m": 0.147,
+  "keyframes": 545
+ },
+ "summary": {
+  "variants_total": 0,
+  "variants_valid": 0,
+  "open_loop_collisions": 0,
+  "sut_pass": 0,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.006,
+  "keyframe_err_m": 0.039,
+  "esmini_agreement": "0/0"
+ }
+}

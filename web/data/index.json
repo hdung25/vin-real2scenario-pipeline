@@ -1,0 +1,262 @@
+[
+ {
+  "name": "scene-0061",
+  "source": "nuscenes:scene-0061",
+  "duration_s": 19.15,
+  "agents": 76,
+  "interaction": "lead_brake",
+  "critical_agent": "c1958768",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 22,
+   "open_loop_collisions": 18,
+   "sut_pass": 19,
+   "sut_aeb": 3,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 3,
+   "replay_ade_m": 0.011,
+   "keyframe_err_m": 0.029,
+   "esmini_agreement": "44/44"
+  }
+ },
+ {
+  "name": "scene-0103",
+  "source": "nuscenes:scene-0103",
+  "duration_s": 19.4,
+  "agents": 98,
+  "interaction": "cut_in",
+  "critical_agent": "dc762bf1",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 25,
+   "open_loop_collisions": 18,
+   "sut_pass": 25,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.013,
+   "keyframe_err_m": 0.03,
+   "esmini_agreement": "50/50"
+  }
+ },
+ {
+  "name": "scene-0553",
+  "source": "nuscenes:scene-0553",
+  "duration_s": 19.9,
+  "agents": 26,
+  "interaction": "cut_in",
+  "critical_agent": "813f2ab6",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 25,
+   "open_loop_collisions": 0,
+   "sut_pass": 25,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.002,
+   "keyframe_err_m": 0.056,
+   "esmini_agreement": "50/50"
+  }
+ },
+ {
+  "name": "scene-0655",
+  "source": "nuscenes:scene-0655",
+  "duration_s": 19.7,
+  "agents": 112,
+  "interaction": "crossing",
+  "critical_agent": "99d539b6",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 25,
+   "open_loop_collisions": 0,
+   "sut_pass": 25,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.021,
+   "keyframe_err_m": 9.423,
+   "esmini_agreement": "50/50"
+  }
+ },
+ {
+  "name": "scene-0757",
+  "source": "nuscenes:scene-0757",
+  "duration_s": 19.8,
+  "agents": 24,
+  "interaction": "other",
+  "critical_agent": "0c3833f7",
+  "summary": {
+   "variants_total": 0,
+   "variants_valid": 0,
+   "open_loop_collisions": 0,
+   "sut_pass": 0,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.006,
+   "keyframe_err_m": 0.039,
+   "esmini_agreement": "0/0"
+  }
+ },
+ {
+  "name": "scene-0796",
+  "source": "nuscenes:scene-0796",
+  "duration_s": 19.6,
+  "agents": 39,
+  "interaction": "other",
+  "critical_agent": "056d745e",
+  "summary": {
+   "variants_total": 0,
+   "variants_valid": 0,
+   "open_loop_collisions": 0,
+   "sut_pass": 0,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.006,
+   "keyframe_err_m": 2.928,
+   "esmini_agreement": "0/0"
+  }
+ },
+ {
+  "name": "scene-0916",
+  "source": "nuscenes:scene-0916",
+  "duration_s": 19.9,
+  "agents": 93,
+  "interaction": "static",
+  "critical_agent": "0633f89a",
+  "summary": {
+   "variants_total": 0,
+   "variants_valid": 0,
+   "open_loop_collisions": 0,
+   "sut_pass": 0,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.024,
+   "keyframe_err_m": 0.034,
+   "esmini_agreement": "0/0"
+  }
+ },
+ {
+  "name": "scene-1077",
+  "source": "nuscenes:scene-1077",
+  "duration_s": 19.9,
+  "agents": 53,
+  "interaction": "lead_brake",
+  "critical_agent": "ed634e83",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 5,
+   "open_loop_collisions": 2,
+   "sut_pass": 5,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.001,
+   "keyframe_err_m": 7.307,
+   "esmini_agreement": "7/10"
+  }
+ },
+ {
+  "name": "scene-1094",
+  "source": "nuscenes:scene-1094",
+  "duration_s": 19.5,
+  "agents": 80,
+  "interaction": "lead_brake",
+  "critical_agent": "3f81e988",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 23,
+   "open_loop_collisions": 8,
+   "sut_pass": 23,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.007,
+   "keyframe_err_m": 9.521,
+   "esmini_agreement": "31/46"
+  }
+ },
+ {
+  "name": "scene-1100",
+  "source": "nuscenes:scene-1100",
+  "duration_s": 19.4,
+  "agents": 30,
+  "interaction": "cut_in",
+  "critical_agent": "6b04180e",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 0,
+   "open_loop_collisions": 0,
+   "sut_pass": 0,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.01,
+   "keyframe_err_m": 0.095,
+   "esmini_agreement": "0/0"
+  }
+ },
+ {
+  "name": "synthetic_crossing",
+  "source": "synthetic:crossing",
+  "duration_s": 10.0,
+  "agents": 2,
+  "interaction": "crossing",
+  "critical_agent": "ped03",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 25,
+   "open_loop_collisions": 3,
+   "sut_pass": 7,
+   "sut_aeb": 17,
+   "sut_fail": 1,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.0,
+   "keyframe_err_m": 0.038,
+   "esmini_agreement": "48/50"
+  }
+ },
+ {
+  "name": "synthetic_cutin",
+  "source": "synthetic:cutin",
+  "duration_s": 12.0,
+  "agents": 2,
+  "interaction": "cut_in",
+  "critical_agent": "cutin01",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 25,
+   "open_loop_collisions": 20,
+   "sut_pass": 18,
+   "sut_aeb": 7,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.0,
+   "keyframe_err_m": 0.022,
+   "esmini_agreement": "50/50"
+  }
+ },
+ {
+  "name": "synthetic_lead_brake",
+  "source": "synthetic:lead_brake",
+  "duration_s": 14.0,
+  "agents": 3,
+  "interaction": "lead_brake",
+  "critical_agent": "lead02",
+  "summary": {
+   "variants_total": 25,
+   "variants_valid": 20,
+   "open_loop_collisions": 10,
+   "sut_pass": 20,
+   "sut_aeb": 0,
+   "sut_fail": 0,
+   "sut_struck_while_stopped": 0,
+   "replay_ade_m": 0.001,
+   "keyframe_err_m": 0.041,
+   "esmini_agreement": "39/40"
+  }
+ }
+]

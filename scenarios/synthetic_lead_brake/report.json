@@ -1,0 +1,985 @@
+{
+ "scene": "synthetic_lead_brake",
+ "source": "synthetic:lead_brake",
+ "agents": 3,
+ "agents_total": 3,
+ "duration_s": 14.0,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "lead02",
+  "category": "car",
+  "min_ttc": 5.51,
+  "t_min_ttc": 10.1,
+  "min_thw": 1.54,
+  "min_gap": 11.11,
+  "risk_s": 3.08,
+  "type": "lead_brake",
+  "t_event": 5.9
+ },
+ "ranking": [
+  {
+   "id": "lead02",
+   "category": "car",
+   "min_ttc": 5.51,
+   "t_min_ttc": 10.1,
+   "min_thw": 1.54,
+   "min_gap": 11.11,
+   "risk_s": 3.08,
+   "type": "lead_brake",
+   "t_event": 5.9
+  },
+  {
+   "id": "adj02",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "truck02",
+   "category": "truck",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "other",
+   "t_event": null
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": 5.51,
+   "min_clearance": 1.48,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 12.38,
+   "fcw": false,
+   "aeb": false,
+   "first_aeb_t": null,
+   "max_decel": 3.5,
+   "collision": false,
+   "min_clearance": 1.48,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "PASS"
+  }
+ },
+ "variants": [
+  {
+   "name": "synthetic_lead_brake_v000",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.0,
+   "onset_shift_s": -1.0,
+   "p1": 1.0,
+   "p2": -1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 11.1
+   },
+   "sut": {
+    "min_ttc": 3.4,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v000.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v000_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v001",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.0,
+   "onset_shift_s": -0.5,
+   "p1": 1.0,
+   "p2": -0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 2.81,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 7.08,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v001.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v001_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v002",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.0,
+   "onset_shift_s": 0.0,
+   "p1": 1.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 5.51,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 12.38,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v002.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v002_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v003",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.0,
+   "onset_shift_s": 0.5,
+   "p1": 1.0,
+   "p2": 0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 27.82,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v003.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v003_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v004",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.0,
+   "onset_shift_s": 1.0,
+   "p1": 1.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": null,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v004.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v004_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v005",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.5,
+   "onset_shift_s": -1.0,
+   "p1": 1.5,
+   "p2": -1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.6
+   },
+   "sut": {
+    "min_ttc": 2.18,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.46,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v005.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v005_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v006",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.5,
+   "onset_shift_s": -0.5,
+   "p1": 1.5,
+   "p2": -0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 9.7
+   },
+   "sut": {
+    "min_ttc": 2.36,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.3,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v006.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v006_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v007",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.5,
+   "onset_shift_s": 0.0,
+   "p1": 1.5,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 0.87,
+    "min_clearance": 0.79,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 5.17,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v007.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v007_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v008",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.5,
+   "onset_shift_s": 0.5,
+   "p1": 1.5,
+   "p2": 0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 2.18,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 11.49,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v008.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v008_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v009",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 1.5,
+   "onset_shift_s": 1.0,
+   "p1": 1.5,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.05,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": null,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v009.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v009_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v010",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.0,
+   "onset_shift_s": -1.0,
+   "p1": 2.0,
+   "p2": -1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.0
+   },
+   "sut": {
+    "min_ttc": 2.09,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v010.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v010_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v011",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.0,
+   "onset_shift_s": -0.5,
+   "p1": 2.0,
+   "p2": -0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.8
+   },
+   "sut": {
+    "min_ttc": 2.2,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v011.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v011_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v012",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.0,
+   "onset_shift_s": 0.0,
+   "p1": 2.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 9.8
+   },
+   "sut": {
+    "min_ttc": 2.35,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v012.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v012_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v013",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.0,
+   "onset_shift_s": 0.5,
+   "p1": 2.0,
+   "p2": 0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 1.16,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 6.63,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v013.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v013_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v014",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.0,
+   "onset_shift_s": 1.0,
+   "p1": 2.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 2.49,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 83.5,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v014.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v014_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v015",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.5,
+   "onset_shift_s": -1.0,
+   "p1": 2.5,
+   "p2": -1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 7.7
+   },
+   "sut": {
+    "min_ttc": 2.08,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v015.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v015_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v016",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.5,
+   "onset_shift_s": -0.5,
+   "p1": 2.5,
+   "p2": -0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.4
+   },
+   "sut": {
+    "min_ttc": 2.16,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v016.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v016_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v017",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.5,
+   "onset_shift_s": 0.0,
+   "p1": 2.5,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 9.3
+   },
+   "sut": {
+    "min_ttc": 2.26,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v017.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v017_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v018",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.5,
+   "onset_shift_s": 0.5,
+   "p1": 2.5,
+   "p2": 0.5,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 10.6
+   },
+   "sut": {
+    "min_ttc": 3.88,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v018.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v018_sut.xosc",
+   "esmini": {
+    "open_loop_collision": true,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v019",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.5,
+   "onset_shift_s": 1.0,
+   "p1": 2.5,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 1.99,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 25.01,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/synthetic_lead_brake_v019.xosc",
+   "xosc_sut": "variants/synthetic_lead_brake_v019_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v020",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.9,
+   "onset_shift_s": -1.0,
+   "p1": 2.9,
+   "p2": -1.0,
+   "valid": false,
+   "issues": [
+    "lead02: |accel| 9.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 7.6
+   },
+   "sut": {
+    "min_ttc": 2.02,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v021",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.9,
+   "onset_shift_s": -0.5,
+   "p1": 2.9,
+   "p2": -0.5,
+   "valid": false,
+   "issues": [
+    "lead02: |accel| 9.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 8.2
+   },
+   "sut": {
+    "min_ttc": 2.1,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v022",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.9,
+   "onset_shift_s": 0.0,
+   "p1": 2.9,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "lead02: |accel| 9.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 9.0
+   },
+   "sut": {
+    "min_ttc": 2.23,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v023",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.9,
+   "onset_shift_s": 0.5,
+   "p1": 2.9,
+   "p2": 0.5,
+   "valid": false,
+   "issues": [
+    "lead02: |accel| 9.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 10.1
+   },
+   "sut": {
+    "min_ttc": 2.21,
+    "fcw": true,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  },
+  {
+   "name": "synthetic_lead_brake_v024",
+   "family": "lead_brake",
+   "agent": "lead02",
+   "brake_scale": 2.9,
+   "onset_shift_s": 1.0,
+   "p1": 2.9,
+   "p2": 1.0,
+   "valid": false,
+   "issues": [
+    "lead02: |accel| 9.1 > 9.0"
+   ],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 1.69,
+    "min_clearance": 1.48,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 19.3,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 3.5,
+    "collision": false,
+    "min_clearance": 1.48,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   }
+  }
+ ],
+ "replay": {
+  "ade_mean": 0.001,
+  "fde_mean": 0.0,
+  "max": 0.037,
+  "entities": {
+   "ego": 0.082,
+   "lead02": 0.083,
+   "adj02": 0.0,
+   "truck02": 0.0
+  },
+  "keyframe_mean_m": 0.041,
+  "keyframe_p95_m": 0.259,
+  "keyframes": 116
+ },
+ "summary": {
+  "variants_total": 25,
+  "variants_valid": 20,
+  "open_loop_collisions": 10,
+  "sut_pass": 20,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.001,
+  "keyframe_err_m": 0.041,
+  "esmini_agreement": "39/40"
+ }
+}

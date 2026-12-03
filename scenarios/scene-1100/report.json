@@ -1,0 +1,1056 @@
+{
+ "scene": "scene-1100",
+ "source": "nuscenes:scene-1100",
+ "agents": 30,
+ "agents_total": 32,
+ "duration_s": 19.4,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "6b04180e",
+  "category": "car",
+  "min_ttc": 0.0,
+  "t_min_ttc": 18.6,
+  "min_thw": null,
+  "min_gap": -0.97,
+  "risk_s": 0.0,
+  "type": "cut_in",
+  "t_event": 18.299999999999976
+ },
+ "ranking": [
+  {
+   "id": "6b04180e",
+   "category": "car",
+   "min_ttc": 0.0,
+   "t_min_ttc": 18.6,
+   "min_thw": null,
+   "min_gap": -0.97,
+   "risk_s": 0.0,
+   "type": "cut_in",
+   "t_event": 18.299999999999976
+  },
+  {
+   "id": "767bc477",
+   "category": "car",
+   "min_ttc": 0.0,
+   "t_min_ttc": 2.2,
+   "min_thw": null,
+   "min_gap": -0.11,
+   "risk_s": 0.0,
+   "type": "cut_in",
+   "t_event": 1.8
+  },
+  {
+   "id": "88b7a3d6",
+   "category": "car",
+   "min_ttc": 0.0,
+   "t_min_ttc": 0.3,
+   "min_thw": null,
+   "min_gap": -0.23,
+   "risk_s": 0.0,
+   "type": "other",
+   "t_event": null
+  },
+  {
+   "id": "e3c44d83",
+   "category": "car",
+   "min_ttc": 0.05,
+   "t_min_ttc": 4.6,
+   "min_thw": null,
+   "min_gap": 0.38,
+   "risk_s": 0.05,
+   "type": "cut_in",
+   "t_event": 4.2
+  },
+  {
+   "id": "ec090f30",
+   "category": "car",
+   "min_ttc": 0.05,
+   "t_min_ttc": 1.8,
+   "min_thw": null,
+   "min_gap": 3.84,
+   "risk_s": 0.05,
+   "type": "cut_in",
+   "t_event": 1.2000000000000002
+  },
+  {
+   "id": "21cdc9f2",
+   "category": "motorcycle",
+   "min_ttc": 0.24,
+   "t_min_ttc": 14.5,
+   "min_thw": null,
+   "min_gap": 1.05,
+   "risk_s": 0.24,
+   "type": "cut_in",
+   "t_event": 14.200999999999983
+  },
+  {
+   "id": "246622de",
+   "category": "car",
+   "min_ttc": 0.57,
+   "t_min_ttc": 7.3,
+   "min_thw": null,
+   "min_gap": 3.84,
+   "risk_s": 0.57,
+   "type": "cut_in",
+   "t_event": 6.9
+  },
+  {
+   "id": "bb0f40c6",
+   "category": "car",
+   "min_ttc": 1.19,
+   "t_min_ttc": 2.5,
+   "min_thw": null,
+   "min_gap": 4.92,
+   "risk_s": 1.19,
+   "type": "cut_in",
+   "t_event": 1.9000000000000001
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": 0.0,
+   "min_clearance": 1.36,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 0.04,
+   "fcw": true,
+   "aeb": true,
+   "first_aeb_t": 4.0,
+   "max_decel": 8.0,
+   "collision": false,
+   "min_clearance": 0.83,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "AEB"
+  }
+ },
+ "variants": [
+  {
+   "name": "scene-1100_v000",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": 0.0,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 169.9 > 9.0",
+    "6b04180e: speed 45.1 > 45.0",
+    "6b04180e: yaw rate 12.14 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 0.0,
+    "min_clearance": 0.33,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": false,
+    "min_clearance": 0.34,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v001",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": 0.0,
+   "p2": 2.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 22.6 > 9.0",
+    "6b04180e: yaw rate 11.09 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.0
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.0,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v002",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": 0.0,
+   "p2": 4.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 28.3 > 9.0",
+    "6b04180e: yaw rate 11.03 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.1
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.1,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v003",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": 0.0,
+   "p2": 6.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 22.0 > 9.0",
+    "6b04180e: yaw rate 11.04 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v004",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": 0.0,
+   "p2": 8.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 18.9 > 9.0",
+    "6b04180e: yaw rate 9.04 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.4
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 19.4,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v005",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -1.5,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 203.7 > 9.0",
+    "6b04180e: speed 51.9 > 45.0",
+    "6b04180e: yaw rate 12.42 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v006",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -1.5,
+   "p2": 2.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 27.3 > 9.0",
+    "6b04180e: yaw rate 11.67 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4
+   },
+   "sut": {
+    "min_ttc": 0.0,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v007",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -1.5,
+   "p2": 4.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 21.0 > 9.0",
+    "6b04180e: yaw rate 10.82 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v008",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -1.5,
+   "p2": 6.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 23.6 > 9.0",
+    "6b04180e: yaw rate 9.37 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v009",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -1.5,
+   "p2": 8.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: yaw rate 5.02 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.4,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v010",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -3.0,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 218.2 > 9.0",
+    "6b04180e: speed 54.8 > 45.0",
+    "6b04180e: yaw rate 15.69 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v011",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -3.0,
+   "p2": 2.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 35.7 > 9.0",
+    "6b04180e: yaw rate 17.38 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v012",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -3.0,
+   "p2": 4.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 28.9 > 9.0",
+    "6b04180e: yaw rate 12.29 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v013",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -3.0,
+   "p2": 6.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 27.8 > 9.0",
+    "6b04180e: yaw rate 12.20 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v014",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -3.0,
+   "p2": 8.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 32.8 > 9.0",
+    "6b04180e: yaw rate 12.11 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220",
+    "new agent-agent overlap 6b04180e/7c7ea451"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v015",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -4.5,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 630.2 > 9.0",
+    "6b04180e: speed 119.5 > 45.0",
+    "6b04180e: yaw rate 23.85 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v016",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -4.5,
+   "p2": 2.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 39.4 > 9.0",
+    "6b04180e: yaw rate 12.66 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v017",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -4.5,
+   "p2": 4.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 39.2 > 9.0",
+    "6b04180e: yaw rate 12.43 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v018",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -4.5,
+   "p2": 6.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 38.6 > 9.0",
+    "6b04180e: yaw rate 12.20 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v019",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -4.5,
+   "p2": 8.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 37.7 > 9.0",
+    "6b04180e: yaw rate 11.97 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.2,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v020",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -6.0,
+   "p2": 0.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 190.6 > 9.0",
+    "6b04180e: speed 45.1 > 45.0",
+    "6b04180e: yaw rate 15.16 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v021",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -6.0,
+   "p2": 2.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 34.4 > 9.0",
+    "6b04180e: yaw rate 11.12 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v022",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -6.0,
+   "p2": 4.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 34.7 > 9.0",
+    "6b04180e: yaw rate 11.06 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v023",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -6.0,
+   "p2": 6.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 35.1 > 9.0",
+    "6b04180e: yaw rate 10.64 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  },
+  {
+   "name": "scene-1100_v024",
+   "family": "cut_in",
+   "agent": "6b04180e",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -6.0,
+   "p2": 8.0,
+   "valid": false,
+   "issues": [
+    "6b04180e: |accel| 35.4 > 9.0",
+    "6b04180e: yaw rate 10.53 > 1.2",
+    "new agent-agent overlap 6b04180e/7028b220"
+   ],
+   "open_loop": {
+    "collision": true,
+    "min_ttc": 0.0,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1
+   },
+   "sut": {
+    "min_ttc": 0.04,
+    "fcw": true,
+    "aeb": true,
+    "first_aeb_t": 4.0,
+    "max_decel": 8.0,
+    "collision": true,
+    "min_clearance": 0.0,
+    "first_collision_t": 18.1,
+    "at_fault": false,
+    "struck_while_stopped": true,
+    "result": "AEB"
+   }
+  }
+ ],
+ "replay": {
+  "ade_mean": 0.01,
+  "fde_mean": 0.0,
+  "max": 0.1,
+  "entities": {
+   "ego": 0.031,
+   "0ba56cee": 0.14,
+   "0debc457": 0.064,
+   "14201e2f": 0.035,
+   "1e5f2a84": 0.069,
+   "21cdc9f2": 1.039,
+   "246622de": 0.055,
+   "3e9aa18f": 0.179,
+   "6b04180e": 0.059,
+   "7028b220": 0.004,
+   "759185c2": 0.031,
+   "767bc477": 0.862,
+   "76bd4f13": 0.001,
+   "88b7a3d6": 1.324,
+   "bb0f40c6": 0.077,
+   "be4d0d7c": 0.07,
+   "ca291f5d": 0.022,
+   "e15f0fb1": 0.046,
+   "e3c44d83": 0.072,
+   "ec090f30": 0.163,
+   "0b2ba0a3": 0.044,
+   "1c6ea643": 0.039,
+   "20200e73": 0.026,
+   "3a929e4c": 0.023,
+   "47b04d51": 0.039,
+   "60e1ec62": 0.036,
+   "7a88efef": 0.022,
+   "7b644b3f": 0.014,
+   "7c7ea451": 0.025,
+   "baa84e90": 0.036,
+   "e548e74b": 0.017
+  },
+  "keyframe_mean_m": 0.095,
+  "keyframe_p95_m": 0.168,
+  "keyframes": 934
+ },
+ "summary": {
+  "variants_total": 25,
+  "variants_valid": 0,
+  "open_loop_collisions": 0,
+  "sut_pass": 0,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.01,
+  "keyframe_err_m": 0.095,
+  "esmini_agreement": "0/0"
+ }
+}

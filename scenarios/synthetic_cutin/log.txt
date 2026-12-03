@@ -1,0 +1,122 @@
+esmini GIT REV: v3.12.1-0-b776510d
+esmini GIT TAG: v3.12.1
+esmini GIT BRANCH: tags/v3.12.1^0
+esmini BUILD VERSION: 6502
+[] [info] Loaded D:\real2sim\scenarios\synthetic_cutin\scene.xosc
+[2026-11-26 12:48:14]
+[] [info] Player options: --osc D:\real2sim\scenarios\synthetic_cutin\scene.xosc --camera_mode orbit --csv_logger D:\real2sim\scenarios\synthetic_cutin\replay.csv --collision --disable_stdout --fixed_timestep 0.05 --ground_plane auto --headless --info_text 1 --logfile_path log.txt --log_level info --text_scale 1.0 --traj_filter 0.1 --light_mode auto 
+[] [info] Run simulation decoupled from realtime, with fixed timestep: 0.05
+[] [info] Generated seed 873768712
+[] [info] Loading D:/real2sim/scenarios/synthetic_cutin/scene.xosc (v1.3)
+[] [info] 0 variables
+[] [info] Loaded OpenDRIVE: road.xodr
+[] [info] Non zero vehicle rear axle x offset: 1.22 found for ego. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_white.osgb:
+[] [info]   car_white.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_cutin/./car_white.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_white.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_cutin/../models/./car_white.osgb
+[] [warn] 3D model car_white.osgb not located, using specified file path
+[] [info] Assigned 3D model car_white.osgb to vehicle ego
+[] [info] Add and deactivate new object "ego" (id 0)
+[] [info] Non zero vehicle rear axle x offset: 1.35 found for cutin01. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_cutin/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_cutin/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle cutin01
+[] [info] Add and deactivate new object "cutin01" (id 1)
+[] [info] Non zero vehicle rear axle x offset: 1.38 found for lead01. Shift 3D model and adjust axles and bounding box accordingly.
+[] [info] 3D model search paths attempted for file car_red.osgb:
+[] [info]   car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_cutin/./car_red.osgb
+[] [info]   D:\real2sim\tools\esmini\bin/../resources/models//./car_red.osgb
+[] [info]   D:/real2sim/scenarios/synthetic_cutin/../models/./car_red.osgb
+[] [warn] 3D model car_red.osgb not located, using specified file path
+[] [info] Assigned 3D model car_red.osgb to vehicle lead01
+[] [info] Add and deactivate new object "lead01" (id 2)
+[] [info] 0 parameters
+[0.000] [info] Log all vehicle data in csv file
+[0.000] [info] Init ego TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] ego New position:
+[0.000] [info] Pos(30.00, -1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -1 s 30.00 offset -0.00 t -1.75
+[0.000] [info] Init ego TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init cutin01 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] cutin01 New position:
+[0.000] [info] Pos(22.00, 1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId 1 s 22.00 offset 0.00 t 1.75
+[0.000] [info] Init cutin01 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init lead01 TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] lead01 New position:
+[0.000] [info] Pos(75.00, -1.75, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -1 s 75.00 offset -0.00 t -1.75
+[0.000] [info] Init lead01 TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] storyBoard initState -> startTransition -> runningState
+[0.000] [info] replay initState -> startTransition -> runningState
+[0.000] [info] replay_act initState -> initToStandbyTransition -> standbyState
+[0.000] [info] act_start: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] act_start: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] replay_act standbyState -> startTransition -> runningState
+[0.000] [info] mg_ego initState -> startTransition -> runningState
+[0.000] [info] man_ego initState -> startTransition -> runningState
+[0.000] [info] follow_ego initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_cutin01 initState -> startTransition -> runningState
+[0.000] [info] man_cutin01 initState -> startTransition -> runningState
+[0.000] [info] follow_cutin01 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] mg_lead01 initState -> startTransition -> runningState
+[0.000] [info] man_lead01 initState -> startTransition -> runningState
+[0.000] [info] follow_lead01 initState -> initToStandbyTransition -> standbyState
+[0.000] [info] start_ego: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_ego: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_ego standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_ego initState -> startTransition -> runningState
+[0.000] [info] start_cutin01: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_cutin01: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_cutin01 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_cutin01 initState -> startTransition -> runningState
+[0.000] [info] start_lead01: true, delay: 0.00, 0.0000 >= 0.0000, edge: none
+[0.000] [info] Trigger /------------------------------------------------
+[0.000] [info] Group 0:
+[0.000] [info] start_lead01: true
+[0.000] [info] Trigger  ------------------------------------------------/
+[0.000] [info] follow_lead01 standbyState -> startTransition -> runningState
+[0.000] [info] act_follow_lead01 initState -> startTransition -> runningState
+[12.000] [info] act_follow_ego runningState -> endTransition -> completeState
+[12.000] [info] follow_ego complete after 1 execution
+[12.000] [info] follow_ego runningState -> endTransition -> completeState
+[12.000] [info] man_ego runningState -> endTransition -> completeState
+[12.000] [info] mg_ego complete after 1 execution
+[12.000] [info] mg_ego runningState -> endTransition -> completeState
+[12.000] [info] act_follow_cutin01 runningState -> endTransition -> completeState
+[12.000] [info] follow_cutin01 complete after 1 execution
+[12.000] [info] follow_cutin01 runningState -> endTransition -> completeState
+[12.000] [info] man_cutin01 runningState -> endTransition -> completeState
+[12.000] [info] mg_cutin01 complete after 1 execution
+[12.000] [info] mg_cutin01 runningState -> endTransition -> completeState
+[12.000] [info] act_follow_lead01 runningState -> endTransition -> completeState
+[12.000] [info] follow_lead01 complete after 1 execution
+[12.000] [info] follow_lead01 runningState -> endTransition -> completeState
+[12.000] [info] man_lead01 runningState -> endTransition -> completeState
+[12.000] [info] mg_lead01 complete after 1 execution
+[12.000] [info] mg_lead01 runningState -> endTransition -> completeState
+[12.000] [info] replay_act runningState -> endTransition -> completeState
+[12.000] [info] replay runningState -> endTransition -> completeState
+[12.550] [info] stop: true, delay: 0.00, 12.5500 > 12.5000, edge: none
+[12.550] [info] Trigger /------------------------------------------------
+[12.550] [info] Group 0:
+[12.550] [info] stop: true
+[12.550] [info] Trigger  ------------------------------------------------/
+[12.550] [info] storyBoard runningState -> stopTransition -> completeState
+[12.550] [info] Closing

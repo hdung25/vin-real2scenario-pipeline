@@ -1,0 +1,1083 @@
+{
+ "scene": "scene-0553",
+ "source": "nuscenes:scene-0553",
+ "agents": 26,
+ "agents_total": 40,
+ "duration_s": 19.9,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "813f2ab6",
+  "category": "car",
+  "min_ttc": 18.6,
+  "t_min_ttc": 14.0,
+  "min_thw": null,
+  "min_gap": 15.35,
+  "risk_s": 18.6,
+  "type": "cut_in",
+  "t_event": 13.697999999999988
+ },
+ "ranking": [
+  {
+   "id": "813f2ab6",
+   "category": "car",
+   "min_ttc": 18.6,
+   "t_min_ttc": 14.0,
+   "min_thw": null,
+   "min_gap": 15.35,
+   "risk_s": 18.6,
+   "type": "cut_in",
+   "t_event": 13.697999999999988
+  },
+  {
+   "id": "2397a588",
+   "category": "pedestrian",
+   "min_ttc": 20.2,
+   "t_min_ttc": 15.2,
+   "min_thw": null,
+   "min_gap": 6.79,
+   "risk_s": 20.2,
+   "type": "crossing",
+   "t_event": 11.8
+  },
+  {
+   "id": "d2583621",
+   "category": "car",
+   "min_ttc": 21.49,
+   "t_min_ttc": 11.4,
+   "min_thw": null,
+   "min_gap": 16.98,
+   "risk_s": 21.49,
+   "type": "cut_in",
+   "t_event": 11.098999999999986
+  },
+  {
+   "id": "f442a98a",
+   "category": "car",
+   "min_ttc": 25.87,
+   "t_min_ttc": 7.2,
+   "min_thw": null,
+   "min_gap": 16.82,
+   "risk_s": 25.87,
+   "type": "cut_in",
+   "t_event": 7.199000000000003
+  },
+  {
+   "id": "7e799fde",
+   "category": "bus",
+   "min_ttc": 27.08,
+   "t_min_ttc": 5.7,
+   "min_thw": null,
+   "min_gap": 11.88,
+   "risk_s": 27.08,
+   "type": "cut_in",
+   "t_event": 5.800000000000001
+  },
+  {
+   "id": "21d40602",
+   "category": "pedestrian",
+   "min_ttc": 37.65,
+   "t_min_ttc": 12.1,
+   "min_thw": null,
+   "min_gap": 6.74,
+   "risk_s": 37.65,
+   "type": "crossing",
+   "t_event": 9.4
+  },
+  {
+   "id": "6a0d7a29",
+   "category": "car",
+   "min_ttc": 38.04,
+   "t_min_ttc": 3.9,
+   "min_thw": null,
+   "min_gap": 13.59,
+   "risk_s": 38.04,
+   "type": "cut_in",
+   "t_event": 4.0
+  },
+  {
+   "id": "9cbb3b5b",
+   "category": "car",
+   "min_ttc": 38.38,
+   "t_min_ttc": 9.2,
+   "min_thw": null,
+   "min_gap": 17.08,
+   "risk_s": 38.38,
+   "type": "cut_in",
+   "t_event": 8.898999999999987
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": null,
+   "min_clearance": 1.52,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 9.33,
+   "fcw": false,
+   "aeb": false,
+   "first_aeb_t": null,
+   "max_decel": 0.54,
+   "collision": false,
+   "min_clearance": 1.52,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "PASS"
+  }
+ },
+ "variants": [
+  {
+   "name": "scene-0553_v000",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": 0.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v000.xosc",
+   "xosc_sut": "variants/scene-0553_v000_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v001",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": 0.0,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v001.xosc",
+   "xosc_sut": "variants/scene-0553_v001_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v002",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": 0.0,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v002.xosc",
+   "xosc_sut": "variants/scene-0553_v002_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v003",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": 0.0,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v003.xosc",
+   "xosc_sut": "variants/scene-0553_v003_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v004",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": 0.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": 0.0,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v004.xosc",
+   "xosc_sut": "variants/scene-0553_v004_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v005",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -1.5,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v005.xosc",
+   "xosc_sut": "variants/scene-0553_v005_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v006",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -1.5,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v006.xosc",
+   "xosc_sut": "variants/scene-0553_v006_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v007",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -1.5,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v007.xosc",
+   "xosc_sut": "variants/scene-0553_v007_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v008",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -1.5,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v008.xosc",
+   "xosc_sut": "variants/scene-0553_v008_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v009",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -1.5,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -1.5,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v009.xosc",
+   "xosc_sut": "variants/scene-0553_v009_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v010",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -3.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v010.xosc",
+   "xosc_sut": "variants/scene-0553_v010_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v011",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -3.0,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v011.xosc",
+   "xosc_sut": "variants/scene-0553_v011_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v012",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -3.0,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v012.xosc",
+   "xosc_sut": "variants/scene-0553_v012_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v013",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -3.0,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v013.xosc",
+   "xosc_sut": "variants/scene-0553_v013_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v014",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -3.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -3.0,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v014.xosc",
+   "xosc_sut": "variants/scene-0553_v014_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v015",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -4.5,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 9.17,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v015.xosc",
+   "xosc_sut": "variants/scene-0553_v015_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v016",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -4.5,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v016.xosc",
+   "xosc_sut": "variants/scene-0553_v016_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v017",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -4.5,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v017.xosc",
+   "xosc_sut": "variants/scene-0553_v017_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v018",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -4.5,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v018.xosc",
+   "xosc_sut": "variants/scene-0553_v018_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v019",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -4.5,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -4.5,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": null,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v019.xosc",
+   "xosc_sut": "variants/scene-0553_v019_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v020",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 0.0,
+   "p1": -6.0,
+   "p2": 0.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.61,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v020.xosc",
+   "xosc_sut": "variants/scene-0553_v020_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v021",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 2.0,
+   "p1": -6.0,
+   "p2": 2.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 8.8,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v021.xosc",
+   "xosc_sut": "variants/scene-0553_v021_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v022",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 4.0,
+   "p1": -6.0,
+   "p2": 4.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 8.98,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v022.xosc",
+   "xosc_sut": "variants/scene-0553_v022_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v023",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 6.0,
+   "p1": -6.0,
+   "p2": 6.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 9.01,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v023.xosc",
+   "xosc_sut": "variants/scene-0553_v023_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0553_v024",
+   "family": "cut_in",
+   "agent": "813f2ab6",
+   "gap_offset_m": -6.0,
+   "post_merge_decel_mps2": 8.0,
+   "p1": -6.0,
+   "p2": 8.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 9.07,
+    "min_clearance": 1.52,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.33,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 0.54,
+    "collision": false,
+    "min_clearance": 1.52,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0553_v024.xosc",
+   "xosc_sut": "variants/scene-0553_v024_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  }
+ ],
+ "replay": {
+  "ade_mean": 0.002,
+  "fde_mean": 0.0,
+  "max": 0.096,
+  "entities": {
+   "ego": 0.0,
+   "254ca291": 0.001,
+   "2d7491fa": 0.001,
+   "2e19253f": 0.126,
+   "2fb9e666": 0.001,
+   "33d05c05": 0.001,
+   "6a0d7a29": 0.206,
+   "6ae762f1": 0.001,
+   "75bbb97a": 0.0,
+   "7a8b2460": 0.22,
+   "7e799fde": 0.151,
+   "813f2ab6": 0.252,
+   "9cbb3b5b": 0.153,
+   "b2a522c2": 0.039,
+   "d2583621": 0.113,
+   "e2afd7ea": 0.045,
+   "e8ee7806": 0.221,
+   "f442a98a": 0.123,
+   "ff07eea7": 0.001,
+   "18cdcf0d": 0.021,
+   "19804c35": 0.021,
+   "21d40602": 0.022,
+   "2397a588": 0.025,
+   "340ccb3c": 0.034,
+   "4f41f550": 0.041,
+   "afd09737": 0.054,
+   "b61b72a5": 0.016
+  },
+  "keyframe_mean_m": 0.056,
+  "keyframe_p95_m": 0.272,
+  "keyframes": 907
+ },
+ "summary": {
+  "variants_total": 25,
+  "variants_valid": 25,
+  "open_loop_collisions": 0,
+  "sut_pass": 25,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.002,
+  "keyframe_err_m": 0.056,
+  "esmini_agreement": "50/50"
+ }
+}

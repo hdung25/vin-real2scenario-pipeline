@@ -1,0 +1,1169 @@
+{
+ "scene": "scene-0655",
+ "source": "nuscenes:scene-0655",
+ "agents": 112,
+ "agents_total": 114,
+ "duration_s": 19.7,
+ "sut": "ACC+AEB (IDM reference)",
+ "interaction": {
+  "id": "99d539b6",
+  "category": "pedestrian",
+  "min_ttc": 5.35,
+  "t_min_ttc": 5.1,
+  "min_thw": 4.81,
+  "min_gap": 40.88,
+  "risk_s": 5.35,
+  "type": "crossing",
+  "t_event": 2.4
+ },
+ "ranking": [
+  {
+   "id": "99d539b6",
+   "category": "pedestrian",
+   "min_ttc": 5.35,
+   "t_min_ttc": 5.1,
+   "min_thw": 4.81,
+   "min_gap": 40.88,
+   "risk_s": 5.35,
+   "type": "crossing",
+   "t_event": 2.4
+  },
+  {
+   "id": "00db2779",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "091e3257",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "0b570b8b",
+   "category": "truck",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "0db80ce9",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "0e6d58d3",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "0f8696c5",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  },
+  {
+   "id": "12b271d6",
+   "category": "car",
+   "min_ttc": null,
+   "t_min_ttc": null,
+   "min_thw": null,
+   "min_gap": null,
+   "risk_s": null,
+   "type": "static",
+   "t_event": null
+  }
+ ],
+ "base": {
+  "valid": true,
+  "issues": [],
+  "open_loop": {
+   "collision": false,
+   "min_ttc": 5.35,
+   "min_clearance": 1.84,
+   "first_collision_t": null
+  },
+  "sut": {
+   "min_ttc": 6.29,
+   "fcw": false,
+   "aeb": false,
+   "first_aeb_t": null,
+   "max_decel": 1.53,
+   "collision": false,
+   "min_clearance": 1.85,
+   "first_collision_t": null,
+   "at_fault": false,
+   "struck_while_stopped": false,
+   "result": "PASS"
+  }
+ },
+ "variants": [
+  {
+   "name": "scene-0655_v000",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -2.0,
+   "walk_speed_scale": 0.8,
+   "p1": -2.0,
+   "p2": 0.8,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 6.82,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 7.69,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v000.xosc",
+   "xosc_sut": "variants/scene-0655_v000_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v001",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -2.0,
+   "walk_speed_scale": 1.0,
+   "p1": -2.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.16,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 8.11,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v001.xosc",
+   "xosc_sut": "variants/scene-0655_v001_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v002",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -2.0,
+   "walk_speed_scale": 1.2,
+   "p1": -2.0,
+   "p2": 1.2,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.16,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 8.58,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v002.xosc",
+   "xosc_sut": "variants/scene-0655_v002_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v003",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -2.0,
+   "walk_speed_scale": 1.4,
+   "p1": -2.0,
+   "p2": 1.4,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.32,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.13,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v003.xosc",
+   "xosc_sut": "variants/scene-0655_v003_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v004",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -2.0,
+   "walk_speed_scale": 1.6,
+   "p1": -2.0,
+   "p2": 1.6,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 8.68,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 9.63,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v004.xosc",
+   "xosc_sut": "variants/scene-0655_v004_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v005",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -1.0,
+   "walk_speed_scale": 0.8,
+   "p1": -1.0,
+   "p2": 0.8,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 6.04,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 6.59,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v005.xosc",
+   "xosc_sut": "variants/scene-0655_v005_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v006",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -1.0,
+   "walk_speed_scale": 1.0,
+   "p1": -1.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 6.04,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 7.28,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v006.xosc",
+   "xosc_sut": "variants/scene-0655_v006_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v007",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -1.0,
+   "walk_speed_scale": 1.2,
+   "p1": -1.0,
+   "p2": 1.2,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.16,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 7.76,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v007.xosc",
+   "xosc_sut": "variants/scene-0655_v007_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v008",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -1.0,
+   "walk_speed_scale": 1.4,
+   "p1": -1.0,
+   "p2": 1.4,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.22,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 7.96,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v008.xosc",
+   "xosc_sut": "variants/scene-0655_v008_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v009",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": -1.0,
+   "walk_speed_scale": 1.6,
+   "p1": -1.0,
+   "p2": 1.6,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 7.23,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 8.08,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v009.xosc",
+   "xosc_sut": "variants/scene-0655_v009_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v010",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 0.0,
+   "walk_speed_scale": 0.8,
+   "p1": 0.0,
+   "p2": 0.8,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.83,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 5.62,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.52,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v010.xosc",
+   "xosc_sut": "variants/scene-0655_v010_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v011",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 0.0,
+   "walk_speed_scale": 1.0,
+   "p1": 0.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 5.35,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 6.29,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v011.xosc",
+   "xosc_sut": "variants/scene-0655_v011_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v012",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 0.0,
+   "walk_speed_scale": 1.2,
+   "p1": 0.0,
+   "p2": 1.2,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 6.07,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 6.62,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v012.xosc",
+   "xosc_sut": "variants/scene-0655_v012_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v013",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 0.0,
+   "walk_speed_scale": 1.4,
+   "p1": 0.0,
+   "p2": 1.4,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 6.07,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 6.87,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v013.xosc",
+   "xosc_sut": "variants/scene-0655_v013_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v014",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 0.0,
+   "walk_speed_scale": 1.6,
+   "p1": 0.0,
+   "p2": 1.6,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 6.12,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 7.24,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v014.xosc",
+   "xosc_sut": "variants/scene-0655_v014_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v015",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 1.0,
+   "walk_speed_scale": 0.8,
+   "p1": 1.0,
+   "p2": 0.8,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 3.99,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 4.75,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.5,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v015.xosc",
+   "xosc_sut": "variants/scene-0655_v015_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v016",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 1.0,
+   "walk_speed_scale": 1.0,
+   "p1": 1.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.48,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 5.31,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.52,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v016.xosc",
+   "xosc_sut": "variants/scene-0655_v016_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v017",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 1.0,
+   "walk_speed_scale": 1.2,
+   "p1": 1.0,
+   "p2": 1.2,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.94,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 5.65,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v017.xosc",
+   "xosc_sut": "variants/scene-0655_v017_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v018",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 1.0,
+   "walk_speed_scale": 1.4,
+   "p1": 1.0,
+   "p2": 1.4,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 5.18,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 5.93,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v018.xosc",
+   "xosc_sut": "variants/scene-0655_v018_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v019",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 1.0,
+   "walk_speed_scale": 1.6,
+   "p1": 1.0,
+   "p2": 1.6,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 5.51,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 6.23,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.53,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v019.xosc",
+   "xosc_sut": "variants/scene-0655_v019_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v020",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 2.0,
+   "walk_speed_scale": 0.8,
+   "p1": 2.0,
+   "p2": 0.8,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 3.03,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 3.98,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.39,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v020.xosc",
+   "xosc_sut": "variants/scene-0655_v020_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v021",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 2.0,
+   "walk_speed_scale": 1.0,
+   "p1": 2.0,
+   "p2": 1.0,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 3.65,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 4.47,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.48,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v021.xosc",
+   "xosc_sut": "variants/scene-0655_v021_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v022",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 2.0,
+   "walk_speed_scale": 1.2,
+   "p1": 2.0,
+   "p2": 1.2,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.08,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 4.76,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.5,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v022.xosc",
+   "xosc_sut": "variants/scene-0655_v022_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v023",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 2.0,
+   "walk_speed_scale": 1.4,
+   "p1": 2.0,
+   "p2": 1.4,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.32,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 4.99,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.51,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v023.xosc",
+   "xosc_sut": "variants/scene-0655_v023_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  },
+  {
+   "name": "scene-0655_v024",
+   "family": "crossing",
+   "agent": "99d539b6",
+   "start_shift_s": 2.0,
+   "walk_speed_scale": 1.6,
+   "p1": 2.0,
+   "p2": 1.6,
+   "valid": true,
+   "issues": [],
+   "open_loop": {
+    "collision": false,
+    "min_ttc": 4.58,
+    "min_clearance": 1.84,
+    "first_collision_t": null
+   },
+   "sut": {
+    "min_ttc": 5.22,
+    "fcw": false,
+    "aeb": false,
+    "first_aeb_t": null,
+    "max_decel": 1.52,
+    "collision": false,
+    "min_clearance": 1.85,
+    "first_collision_t": null,
+    "at_fault": false,
+    "struck_while_stopped": false,
+    "result": "PASS"
+   },
+   "xosc": "variants/scene-0655_v024.xosc",
+   "xosc_sut": "variants/scene-0655_v024_sut.xosc",
+   "esmini": {
+    "open_loop_collision": false,
+    "sut_collision": false
+   }
+  }
+ ],
+ "replay": {
+  "ade_mean": 0.021,
+  "fde_mean": 0.001,
+  "max": 0.127,
+  "entities": {
+   "ego": 0.081,
+   "00db2779": 0.003,
+   "091e3257": 0.025,
+   "0b570b8b": 0.035,
+   "0db80ce9": 0.035,
+   "0e6d58d3": 0.035,
+   "0f8696c5": 0.043,
+   "12b271d6": 0.034,
+   "14894b0c": 0.004,
+   "16895bcf": 0.043,
+   "1761d7e3": 0.015,
+   "18fddd5b": 0.002,
+   "1b43924e": 0.022,
+   "1b5bc227": 0.021,
+   "2026e171": 0.077,
+   "206e2832": 0.016,
+   "21181b6d": 0.037,
+   "212c5180": 0.061,
+   "226e5515": 0.041,
+   "23605e70": 0.048,
+   "26ab50d0": 0.023,
+   "29a92cbb": 0.002,
+   "2e001701": 0.006,
+   "2e0801a5": 0.161,
+   "30b7e35f": 0.003,
+   "3123cd7f": 0.005,
+   "32e7ed87": 0.057,
+   "34785080": 0.047,
+   "352b6818": 0.009,
+   "358ab7ce": 0.02,
+   "36f7abf6": 0.029,
+   "37d3c064": 0.041,
+   "3c10bfaa": 0.043,
+   "3ec59258": 0.034,
+   "4185c910": 0.019,
+   "4330e3c2": 0.02,
+   "493d6306": 0.006,
+   "49cc19a8": 0.03,
+   "4de3dc51": 0.039,
+   "4fb450f9": 0.01,
+   "5553c7ac": 0.018,
+   "5bc3bb61": 0.032,
+   "5e9cc310": 0.025,
+   "5f4c4357": 0.03,
+   "6d3f2eb6": 0.004,
+   "7405d312": 0.001,
+   "7a1af39c": 194.782,
+   "7db0c4b1": 0.046,
+   "859059e8": 0.001,
+   "8a8eaacb": 0.023,
+   "8b0e0efa": 0.053,
+   "8b98205c": 0.01,
+   "8e7b9010": 0.03,
+   "8eb30bc4": 273.069,
+   "9123be01": 0.023,
+   "94b33ce3": 0.026,
+   "98f488b7": 0.023,
+   "9c385026": 0.037,
+   "9efe2d8d": 0.053,
+   "a5932912": 0.038,
+   "a8d930a7": 0.015,
+   "ad2abee4": 0.039,
+   "b14ab9a6": 0.003,
+   "b17ab8db": 0.038,
+   "b54fae81": 0.048,
+   "b7c58b5c": 268.244,
+   "bafb6a9a": 0.004,
+   "bca6048a": 0.004,
+   "c0560c17": 0.021,
+   "c0eaa88c": 0.017,
+   "c2752059": 0.003,
+   "c56ebf9c": 0.063,
+   "c5ce75ab": 0.0,
+   "c9d40e14": 0.0,
+   "ca036e08": 283.976,
+   "ca66f64d": 0.035,
+   "cbdf0fdd": 0.032,
+   "cd2cf7e7": 0.048,
+   "cfb49ec4": 0.028,
+   "d11d0527": 0.001,
+   "d1f017b0": 0.03,
+   "df82a053": 0.011,
+   "df8a0ce6": 0.027,
+   "e0f053d9": 0.039,
+   "e446cbc2": 0.003,
+   "e80a0817": 0.041,
+   "e93fdc4a": 313.663,
+   "ea775f0d": 0.004,
+   "eaa126bb": 0.043,
+   "edd08c8d": 0.038,
+   "ee476922": 0.043,
+   "f04118bb": 0.002,
+   "f15b074a": 0.048,
+   "f16416f5": 0.04,
+   "f1de517c": 0.021,
+   "f28d90e2": 324.253,
+   "f3203011": 0.015,
+   "f3a67279": 0.029,
+   "f3c4730a": 0.054,
+   "f6313eb5": 0.031,
+   "f637a88b": 0.04,
+   "f6f32719": 0.001,
+   "f97150a5": 0.003,
+   "fa115db1": 0.074,
+   "fa7e8e45": 0.041,
+   "fd6db376": 0.001,
+   "234c5ad9": 313.057,
+   "433e28f8": 0.02,
+   "454b1744": 1.296,
+   "99d539b6": 0.016,
+   "e2ccd2c0": 0.046,
+   "e84e1ee6": 0.035,
+   "fe199544": 0.015
+  },
+  "keyframe_mean_m": 9.423,
+  "keyframe_p95_m": 0.105,
+  "keyframes": 2146
+ },
+ "summary": {
+  "variants_total": 25,
+  "variants_valid": 25,
+  "open_loop_collisions": 0,
+  "sut_pass": 25,
+  "sut_aeb": 0,
+  "sut_fail": 0,
+  "sut_struck_while_stopped": 0,
+  "replay_ade_m": 0.021,
+  "keyframe_err_m": 9.423,
+  "esmini_agreement": "50/50"
+ }
+}
